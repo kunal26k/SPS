@@ -169,6 +169,20 @@ const READONLY_PATHS = new Set([
   "albums:albums[].photos[].h",
 ]);
 
+// The upload box on every album. scripts/process-photos.mjs (run by the site workflow) turns each item
+// into a resized photo + thumbnail in `photos`, then empties this list.
+const NEW_PHOTOS_FIELD = {
+  name: "newPhotos",
+  label: "Add photos",
+  type: "object",
+  description: "Upload photos here and save. A few minutes later they are resized, added to Photos above, and this list empties.",
+  list: { collapsible: { collapsed: false, summary: "{index}. {caption}" } },
+  fields: [
+    { name: "photo", label: "Photo", type: "image", options: { media: "inbox" }, required: true },
+    { name: "caption", label: "Caption", type: "string", description: OVERRIDES.descriptions.alt },
+  ],
+};
+
 // Number fields that are currently `null` in the data.
 const NULL_AS_NUMBER = new Set(["bookCount", "capacity", "vehicleCount"]);
 
@@ -268,6 +282,7 @@ function inferFields(objects, parentPath, ctx) {
 
 function inferField(key, values, path, ctx) {
   const id = `${ctx.fileId}:${path}`;
+  if (id === "albums:albums[].newPhotos") return NEW_PHOTOS_FIELD; // always [] in the data, so it cannot be inferred
   const present = values.filter((v) => v !== null);
   const kinds = new Set(present.map(typeOf));
   if (kinds.size > 1) throw new Error(`Mixed types at ${id}: ${[...kinds].join(", ")}`);
@@ -382,6 +397,7 @@ const config = {
   media: [
     { name: "photos", label: "Photos", input: "public/photos", output: "/photos", categories: ["image"] },
     { name: "uploads", label: "Uploads", input: "public/uploads", output: "/uploads", categories: ["image"] },
+    { name: "inbox", label: "Photo inbox", input: "public/uploads/inbox", output: "/uploads/inbox", categories: ["image"] },
   ],
   content: [
     {

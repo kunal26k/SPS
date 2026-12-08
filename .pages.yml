@@ -12,6 +12,11 @@ media:
     input: "public/uploads"
     output: "/uploads"
     categories: [image]
+  - name: inbox
+    label: Photo inbox
+    input: "public/uploads/inbox"
+    output: "/uploads/inbox"
+    categories: [image]
 content:
   - name: pages
     label: Pages
@@ -2910,6 +2915,25 @@ content:
                 type: number
                 description: "Set automatically when photos are processed."
                 readonly: true
+          - name: newPhotos
+            label: Add photos
+            type: object
+            description: "Upload photos here and save. A few minutes later they are resized, added to Photos above, and this list empties."
+            list:
+              collapsible:
+                collapsed: false
+                summary: "{index}. {caption}"
+            fields:
+              - name: photo
+                label: Photo
+                type: image
+                options:
+                  media: inbox
+                required: true
+              - name: caption
+                label: Caption
+                type: string
+                description: "Describe the photo for people using screen readers."
   - name: site-settings
     label: Site settings
     type: group

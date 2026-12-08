@@ -1,0 +1,88 @@
+# Builds and publishes the site on every push to main (live) or preview (staging).
+#
+#   main    -> https://kunal26k.github.io/SPS/            (root of the gh-pages branch)
+#   preview -> https://kunal26k.github.io/SPS/preview/    (gh-pages/preview/)
+#
+# Steps: process uploaded photos, build, deploy. Admins edit on `preview` in Pages CMS; applying
+# their changes is merging preview into main.
+#
+# Versions: package.json has no packageManager/engines, so Node 20 is used, and pnpm 9 because
+# pnpm-lock.yaml is lockfileVersion 9.0 (the pnpm 9 format).
+name: site
+
+on:
+  push:
+    branches: [main, preview]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pages-deploy
+  cancel-in-progress: false
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    env:
+      BRANCH: ${{ github.ref_name }}
+    steps:
+      - name: Only main and preview can be deployed
+        run: |
+          case "$BRANCH" in main | preview) ;; *) echo "::error::Run this workflow on main or preview, not '$BRANCH'"; exit 1 ;; esac
+
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 9
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      # sharp lives outside the repo so package.json and the lockfile stay untouched.
+      - name: Install sharp for photo processing
+        run: |
+          npm install --prefix "$RUNNER_TEMP/sharp" sharp@0.35.5
+          echo "SHARP_DIR=$RUNNER_TEMP/sharp" >> "$GITHUB_ENV"
+
+      - name: Process uploaded photos
+        run: node scripts/process-photos.mjs
+
+      - name: Commit processed photos
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -A
+            git commit -m "chore(photos): process uploads"
+            git push origin "HEAD:$BRANCH"
+          else
+            echo "No photo changes."
+          fi
+
+      - name: Check the CMS config is up to date
+        run: |
+          node scripts/gen-pages-yml.mjs
+          git diff --exit-code .pages.yml
+          node scripts/check-pages-yml.mjs
+
+      - name: Build the static site
+        run: pnpm export:site
+
+      - name: Keep the preview out of search engines
+        if: env.BRANCH == 'preview'
+        run: |
+          find site-dist -name '*.html' -exec sed -i 's|<head>|<head><meta name="robots" content="noindex">|' {} +
+          test "$(grep -L 'name="robots" content="noindex"' site-dist/*.html | wc -l)" = "0"
+
+      - name: Deploy to gh-pages
+        run: scripts/deploy-gh-pages.sh "$BRANCH" site-dist

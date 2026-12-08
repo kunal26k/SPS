@@ -201,7 +201,12 @@ function checkFields(fields, objects, path, entry) {
       }
       case "object":
         if (!present.every((v) => v && typeof v === "object" && !Array.isArray(v))) err(`${entry}:${p} object field holds a non-object`);
-        else checkFields(f.fields, present, isList ? `${p}[]` : p, entry);
+        else if (present.length === 0 && isList) {
+          // An empty list (e.g. albums[].newPhotos) cannot be compared key by key; just check the fields are well formed.
+          for (const sub of f.fields ?? []) for (const k of ["name", "label", "type"]) if (typeof sub[k] !== "string" || !sub[k]) err(`${entry}:${p}[] sub-field missing ${k}`);
+          if (!Array.isArray(f.fields) || !f.fields.length) err(`${entry}:${p} has no fields`);
+          else for (const sub of f.fields) if (sub.type === "image" && !mediaByName.has(sub.options?.media)) err(`${entry}:${p}.${sub.name} image media "${sub.options?.media}" is not a media library`);
+        } else checkFields(f.fields, present, isList ? `${p}[]` : p, entry);
         break;
     }
     if (f.type !== "object" && f.fields) err(`${entry}:${p} has fields but is not an object`);

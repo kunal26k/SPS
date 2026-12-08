@@ -15,6 +15,7 @@ export type Album = {
   date: string; // YYYY-MM-DD
   desc: string;
   photos: Photo[];
+  newPhotos?: { photo: string; caption: string }[]; // uploads waiting to be processed; not shown on the site
 };
 
 const CATS: Record<string, string> = {
@@ -77,7 +78,10 @@ function trapTab(e: KeyboardEvent, root: HTMLElement | null) {
   }
 }
 
-export function EventsGallery({ albums }: { albums: Album[] }) {
+export function EventsGallery({ albums: allAlbums }: { albums: Album[] }) {
+  // An album with no photos yet (just created in the CMS, before its uploads are processed) would be an empty
+  // card, so it stays out of the page until it has at least one photo.
+  const albums = useMemo(() => allAlbums.filter((a) => Array.isArray(a.photos) && a.photos.length > 0), [allAlbums]);
   const [today, setToday] = useState<Ymd | null>(null);
   const [openId, setOpenId] = useState<string | null>(null);
   const [shown, setShown] = useState(PAGE);
