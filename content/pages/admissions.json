@@ -1,0 +1,479 @@
+{
+  "openBar": {
+    "text": "<strong>Admissions Open · Session 2025–26</strong> &nbsp;·&nbsp; Nursery to Class XI · Limited seats per class",
+    "callLink": "tel:+917300502640",
+    "callLabel": "📞 +91 73005 02640",
+    "waLink": "https://wa.me/917300502640",
+    "waLabel": "WhatsApp"
+  },
+  "header": {
+    "headPhoto": "/photos/banner-admissions.jpg",
+    "headPhotoAlt": "",
+    "crumb": "Home / Admissions",
+    "headTag": "CBSE · Affiliation No. 3530299 · Session 2025–26",
+    "title": "Join the SPS family.",
+    "lede": "CBSE academics in Almora since 2001 — and a quiet, careful admissions process that begins with a conversation, not a form. Visit us. Walk through the classrooms. Meet a teacher. Then decide.",
+    "anchors": [
+      {
+        "link": "#why",
+        "label": "Why SPS"
+      },
+      {
+        "link": "#process",
+        "label": "How it works"
+      },
+      {
+        "link": "#age",
+        "label": "Age criteria"
+      },
+      {
+        "link": "#assessment",
+        "label": "Assessment"
+      },
+      {
+        "link": "#visit",
+        "label": "Visit campus"
+      },
+      {
+        "link": "#fees",
+        "label": "Fees"
+      },
+      {
+        "link": "#after",
+        "label": "After admission"
+      },
+      {
+        "link": "#faq",
+        "label": "FAQ"
+      }
+    ]
+  },
+  "why": {
+    "visible": true,
+    "eyebrow": "Why SPS",
+    "title": "A school chosen by 1,300 families across Kumaon.",
+    "intro": "There are several good schools in Almora — we know that, and we respect them. Here is what we believe makes the choice of Sharda Public School worth the weight a parent gives it.",
+    "av": "VS",
+    "label": "A note from the Principal",
+    "quote": "\"Choosing a school is the most important decision you will make for your child in these years. Come and meet us — sit in a classroom, walk by the swimming pool, ask the hardest questions you can think of. We have nothing to hide and a great deal to be proud of.\"",
+    "name": "Mrs. Vinita Shekhar &nbsp;<em>· Principal, Sharda Public School</em>",
+    "whyPillars": [
+      {
+        "cardPhoto": "/photos/adm-results.jpg",
+        "cardPhotoAlt": "",
+        "num": "01",
+        "heading": "Results that consistently lead Almora",
+        "text": "Consistently top CBSE results in the region for over a decade, with a 1:20 teacher–student ratio that means your child is known by name and tracked individually. Board readiness is built into the timetable — not bought from outside coaching."
+      },
+      {
+        "cardPhoto": "/photos/adm-facilities.jpg",
+        "cardPhotoAlt": "",
+        "num": "02",
+        "heading": "Facilities most Almora schools don't have",
+        "text": "A working AI & Robotics Lab with 3D printers and microcontrollers, a 25-metre heated swimming pool with certified coaches, science laboratories per CBSE norms and a film-making studio. Real facilities, used in the curriculum every week — not on a brochure."
+      },
+      {
+        "cardPhoto": "/photos/adm-trusted.jpg",
+        "cardPhotoAlt": "",
+        "num": "03",
+        "heading": "Trusted since 2001 — with alumni at IIT & Edinburgh",
+        "text": "Since 2001, families across Kumaon have sent their children to SPS. Our recent graduates are at IIT Madras, IIT Jodhpur, AIIMS, LSR & St. Stephen's, the University of Edinburgh and Melbourne — sent there from a school in the hills, by teachers who knew them well."
+      }
+    ],
+    "softCta": "Visit us. <a href=\"#visit\">See the difference in person.</a>"
+  },
+  "process": {
+    "visible": true,
+    "eyebrow": "How Admission Works",
+    "title": "Four steps from enquiry to enrolment.",
+    "intro": "The same four steps for every class, Nursery to Class XI. The admissions office at the Senior Branch walks you through each one.",
+    "items": [
+      {
+        "step": "Step 1",
+        "heading": "Enquiry & school visit",
+        "text": "Visit our campus or connect with us to understand our programs and environment. <a href=\"#visit\" style=\"color:var(--forest);\">Plan a visit →</a>"
+      },
+      {
+        "step": "Step 2",
+        "heading": "Registration",
+        "text": "Collect the admission form and submit it with the required documents. <a href=\"#age\" style=\"color:var(--forest);\">Check age criteria →</a>"
+      },
+      {
+        "step": "Step 3",
+        "heading": "Interaction / assessment",
+        "text": "A brief, age-appropriate interaction or assessment to understand class readiness. <a href=\"#assessment\" style=\"color:var(--forest);\">What to expect →</a>"
+      },
+      {
+        "step": "Step 4",
+        "heading": "Verification & confirmation",
+        "text": "Admission is finalised after document verification and fee submission. <a href=\"#fees\" style=\"color:var(--forest);\">About fees →</a>"
+      }
+    ]
+  },
+  "age": {
+    "visible": true,
+    "eyebrow": "Age Eligibility & Class Criteria",
+    "title": "Which class is right for your child?",
+    "intro": "SPS follows CBSE's age norms, which set the cut-off as on 31 March of the academic year. Use this table as a starting point, then call us — there are always edge cases, and we are happy to walk through them.",
+    "items": [
+      "Class",
+      "Minimum age (as on 31 March)",
+      "Cut-off date",
+      "Campus",
+      "Special notes"
+    ],
+    "ageTableItems": [
+      {
+        "className": "Nursery",
+        "age": "3 years completed",
+        "cell": "31 March 2025",
+        "camp": "Junior Branch · Khatyari",
+        "cell2": "Toilet-trained, comfortable away from parent for short periods"
+      },
+      {
+        "className": "LKG",
+        "age": "4 years completed",
+        "cell": "31 March 2025",
+        "camp": "Junior Branch · Khatyari",
+        "cell2": "One year of pre-school recommended, not mandatory"
+      },
+      {
+        "className": "UKG",
+        "age": "5 years completed",
+        "cell": "31 March 2025",
+        "camp": "Junior Branch · Khatyari",
+        "cell2": "—"
+      },
+      {
+        "className": "Class I",
+        "age": "6 years completed",
+        "cell": "31 March 2025",
+        "camp": "Junior Branch · Khatyari",
+        "cell2": "Per NEP 2020 / CBSE norms"
+      },
+      {
+        "className": "Classes II – V",
+        "age": "As per CBSE class-age table",
+        "cell": "31 March 2025",
+        "camp": "Junior Branch · Khatyari",
+        "cell2": "Lateral entry — Transfer Certificate (TC) required"
+      },
+      {
+        "className": "Classes VI – VIII",
+        "age": "11 / 12 / 13 yrs as per class",
+        "cell": "31 March 2025",
+        "camp": "Senior Branch · Dugalkhola",
+        "cell2": "Lateral entry — TC + last year's report card"
+      },
+      {
+        "className": "Classes IX – X",
+        "age": "14 / 15 yrs as per class",
+        "cell": "31 March 2025",
+        "camp": "Senior Branch · Dugalkhola",
+        "cell2": "TC mandatory · Class IX subject choice cycle"
+      },
+      {
+        "className": "Class XI",
+        "age": "After Class X result",
+        "cell": "Within 15 days of CBSE Class X result",
+        "camp": "Senior Branch · Dugalkhola",
+        "cell2": "Stream allocation: Science / Commerce / Humanities"
+      }
+    ],
+    "ageNotes": [
+      {
+        "label": "Mid-year & lateral admissions",
+        "text": "Mid-year admissions are accepted in <strong>Classes I to IX</strong> against any vacancy, subject to a short academic interaction. In addition to standard documents, you will need: <strong>TC, last year's final report card, current session's progress reports</strong>, and a <strong>migration certificate</strong> if transferring across boards."
+      },
+      {
+        "label": "Admission period",
+        "text": "Admissions for each session run from <strong>April to September</strong>, subject to seats in each class. Visit the admissions office at the <strong>Senior Branch, Dugalkhola</strong>, Mon–Sat, 8:30 AM – 2:30 PM."
+      },
+      {
+        "label": "EWS / RTE quota seats",
+        "text": "As an unaided private school, SPS observes the spirit of the RTE Act, 2009."
+      }
+    ]
+  },
+  "assessment": {
+    "visible": true,
+    "eyebrow": "The Assessment · Step 3 of the Process",
+    "title": "What actually happens on assessment day.",
+    "intro": "We have heard parents call this \"the test.\" It isn't, really — and it isn't meant to feel like one. Here is exactly what your child will experience, by age, with no surprises.",
+    "items": [
+      {
+        "stage": "Pre-school",
+        "level": "Nursery · LKG · UKG",
+        "text": "This is <strong>not a written test</strong>. A class teacher and a counsellor sit with your child for a 20–30 minute play-based interaction — colouring, simple puzzles, picking up toys, listening to a short story, and a little chat. We are looking for <strong>readiness, curiosity and social comfort</strong>, not letters or numbers. Parents are with the child for the first few minutes and just outside the room afterwards. Please do not coach your child or quiz them in advance — it makes them anxious without helping.",
+        "label": "Format",
+        "value": "20–30 min · Play-based<br/>Parent stays nearby"
+      },
+      {
+        "stage": "Primary lateral entry",
+        "level": "Class I – V",
+        "text": "A short, friendly written interaction in <strong>English, Hindi and Mathematics</strong>, set at the level of the class your child is applying to. The teacher reads the questions aloud where appropriate. There is also a brief reading-aloud session and a small chat with the class teacher. We are looking for class fit and any catch-up support that may be useful — never to filter a child out who simply needs a settling term.",
+        "label": "Format",
+        "value": "~45 min written + 10 min chat<br/>Subjects per class level"
+      },
+      {
+        "stage": "Middle & Secondary",
+        "level": "Class VI – X",
+        "text": "A written assessment in <strong>English, Hindi, Mathematics and Science</strong> (and Social Science from Class VIII), at the level of the class being applied to. This is followed by a 10–15 minute personal interaction with the academic head and the relevant subject teacher. For Class IX and X, the previous year's CBSE / school report card is reviewed alongside.",
+        "label": "Format",
+        "value": "Written assessment + 10–15 min interaction<br/>Conducted at Senior Branch"
+      },
+      {
+        "stage": "Class XI · Stream selection",
+        "level": "Post Class X result",
+        "text": "For Class XI, there is no separate written test for SPS students continuing from Class X. Stream allocation — <strong>Science, Commerce or Humanities</strong> — is based on the CBSE Class X result, subject preferences declared at the end of Class X, and the recommendation from the academic counsellor. New students applying from outside also bring their CBSE Class X mark sheet for the same conversation. <strong>Yes</strong> — every Class XI applicant gets a one-to-one counselling session before locking in a stream.",
+        "label": "Format",
+        "value": "Counselling-led<br/>Class X result + interview"
+      }
+    ],
+    "assessReassure": "No child is judged on a single day. We are looking for <span>the right fit</span> — for them and for us."
+  },
+  "visit": {
+    "visible": true,
+    "eyebrow": "Visit SPS",
+    "title": "There is nothing we love more than meeting a family.",
+    "intro": "Brochures and websites can only do so much. Walk into a classroom mid-lesson; smell the chalk and the deodar; meet a teacher who has been here for fourteen years. That is the visit we would like to host you for.",
+    "items": [
+      {
+        "image": "/photos/adm-tour-library.jpg",
+        "imageAlt": "Library",
+        "caption": "Library"
+      },
+      {
+        "image": "/photos/adm-tour-lab.jpg",
+        "imageAlt": "Science lab",
+        "caption": "Science lab"
+      },
+      {
+        "image": "/photos/adm-tour-pool.jpg",
+        "imageAlt": "Swimming pool",
+        "caption": "Swimming pool"
+      },
+      {
+        "image": "/photos/adm-tour-dining.jpg",
+        "imageAlt": "Dining hall",
+        "caption": "Dining hall"
+      }
+    ],
+    "heading": "What a campus tour covers",
+    "subtitle": "Roughly 60–75 minutes · Senior Branch (with optional Junior Branch viewing)",
+    "tourListItems": [
+      "Reception & admissions office",
+      "A live primary classroom (with permission)",
+      "A live middle / senior classroom",
+      "Physics laboratory",
+      "Chemistry laboratory",
+      "Biology laboratory",
+      "Computer laboratory",
+      "AI & Robotics Lab (with a demo)",
+      "Senior & junior libraries",
+      "25-metre heated swimming pool",
+      "Sports field & basketball court",
+      "Indoor sports — TT, badminton",
+      "Music & dance rooms",
+      "Theatre / film-making studio",
+      "Art & craft studio",
+      "Cafeteria & sample meal",
+      "School clinic & counsellor's office",
+      "Transport bay & route map",
+      "Meeting with a teacher of your choice",
+      "15-min closing chat with admissions"
+    ],
+    "av": "AO",
+    "name": "Admissions Office",
+    "tourItem": "Senior Branch · +91 73005 02640",
+    "link": "tel:+917300502640",
+    "label": "Call to book",
+    "visitCardHeading": "Book a campus tour",
+    "text": "<strong>Senior Branch</strong>, Near Circuit House, Dugalkhola, Almora<br/><strong>Hours:</strong> Mon–Sat · 8:30 AM – 2:30 PM<br/>Walk-ins welcome, but a phone or WhatsApp booking lets us assign a teacher and a class to visit.",
+    "amberLink": "tel:+917300502640",
+    "icon": "📞",
+    "amberLabel": "Call",
+    "outlLink": "https://wa.me/917300502640",
+    "outlLabel": "WhatsApp",
+    "askBoxLabel": "On your visit",
+    "askBoxHeading": "Six questions every parent should ask.",
+    "askBoxItems": [
+      "Can I see the most recent Class X & XII result, line by line?",
+      "What is the actual teacher–student ratio in my child's class?",
+      "Is outside tuition assumed for board classes? Why or why not?",
+      "How will I know how my child is doing — between formal PTMs?",
+      "What does the school do when a child is struggling academically or emotionally?",
+      "Can I meet a teacher who has been here longer than five years?"
+    ]
+  },
+  "fees": {
+    "visible": true,
+    "eyebrow": "Fees, Scholarships & Financial Information",
+    "title": "Honest, clear, and shared in person.",
+    "intro": "We do not publish a fee table on this page — and we want to explain why. Fees vary by class and by the optional services a family chooses. The full structure is shared at the admissions office, in a single sheet, with everything itemised.",
+    "text": "\"<span>We believe every deserving child in Kumaon</span> should have access to quality education. Our fee structure is shaped around that conviction — and the admissions office will walk you through every line of it.\"",
+    "items": [
+      {
+        "icon": "₹",
+        "heading": "What the standard fee covers",
+        "text": "Tuition, CBSE registration & examination charges, library and laboratory access, sports participation, co-curricular activities (music, art, theatre), school health-room services and parent-portal access.",
+        "items": [
+          "Tuition & instruction",
+          "CBSE board fees (Class X & XII)",
+          "Library & laboratory usage",
+          "Sports facilities (incl. swimming pool)",
+          "Co-curricular & house events"
+        ]
+      },
+      {
+        "icon": "+",
+        "heading": "Optional add-ons",
+        "text": "Some services are charged separately so families can opt in only where they need them — keeping the base fee as lean as possible.",
+        "items": [
+          "School transport · GPS-tracked fleet, route-wise pricing",
+          "Cafeteria meals · monthly or daily",
+          "School uniform & PE kit",
+          "Books & stationery (CBSE list)",
+          "Optional add-on classes (e.g., Trinity music grades)"
+        ]
+      }
+    ],
+    "feeCards": [
+      {
+        "icon": "⚖",
+        "heading": "EWS & RTE seats",
+        "text": "The Right to Education Act, 2009 mandates 25% reservation in entry-level classes of unaided private schools for children from economically weaker sections and disadvantaged groups. The admissions office shares the application window and documents required."
+      },
+      {
+        "icon": "⟲",
+        "heading": "Payment options",
+        "text": "NEFT, UPI and demand draft are accepted; cash is discouraged but available at the accounts counter. The payment schedule is shared with the fee sheet at the admissions office."
+      },
+      {
+        "icon": "!",
+        "heading": "One-time admission charges",
+        "text": "A one-time registration fee is collected at the time of submitting the application form, and a separate admission fee on confirmation of a seat. Both amounts are shared in writing at the office."
+      }
+    ],
+    "feesCloseText": "\"For complete fee details, please visit our admissions office or call us — we are happy to walk you through everything, line by line, with no obligation.\"",
+    "amberLink": "tel:+917300502640",
+    "amberLabel": "Call admissions · +91 73005 02640",
+    "outlLink": "mailto:admission@shardapublicschool.com",
+    "outlLabel": "Email for fee schedule"
+  },
+  "after": {
+    "visible": true,
+    "eyebrow": "After Admission",
+    "title": "What happens between confirmation and the first morning.",
+    "intro": "Once your child has a seat, our work really begins. Here is the rhythm of the days between admission and the first morning of school — so nothing is unexpected.",
+    "items": [
+      {
+        "step": "Step 1 · The week of admission",
+        "heading": "Welcome call & portal set-up",
+        "text": "A welcome call from the class teacher within five working days. Parent Portal credentials are issued, the family WhatsApp group for the class is shared, and you are walked through the school's app and notice-board."
+      },
+      {
+        "step": "Step 2 · 4–6 weeks before session",
+        "heading": "Orientation & Welcome Day",
+        "text": "A half-day on campus where new students meet their class teacher and classmates, walk through the school, and parents receive the year's calendar, syllabus, and key policies."
+      },
+      {
+        "step": "Step 3 · 3–4 weeks before",
+        "heading": "Uniform, books & supplies",
+        "text": "Uniform details and the CBSE booklist are provided at orientation. A small starter stationery kit is distributed on Day 1."
+      },
+      {
+        "step": "Step 4 · 2–3 weeks before",
+        "heading": "Transport registration",
+        "text": "The SPS school bus fleet is GPS-tracked and runs on fixed routes across Almora and surrounding areas. Route map and pickup-point allocation is confirmed with the transport office on registration."
+      },
+      {
+        "step": "Step 5 · Ongoing",
+        "heading": "Parent communication channels",
+        "text": "Daily: school diary (Nursery–V) or Parent Portal app (VI–XII). Weekly: class WhatsApp group moderated by the class teacher. Monthly: digital progress note. Termly: formal Parent–Teacher Meeting."
+      },
+      {
+        "step": "Step 6 · Day 1",
+        "heading": "The first morning",
+        "text": "You will be expected at the gate by 8:00 AM. The class teacher is at the door. Parents of Nursery–KG students are welcome to stay for the first 30 minutes; parents of older students are walked through a short coffee briefing in the visitor lounge."
+      }
+    ],
+    "label": "Day 1 Checklist",
+    "heading": "What to bring on the first morning.",
+    "text": "Keep it light — we'd rather your child arrive at 8 a.m. unhurried, than fully equipped. Anything missing on Day 1 is genuinely fine; we'll sort it together that week.",
+    "checklistItems": [
+      "<strong>School ID card</strong> &amp; transport tag (issued at orientation)",
+      "<strong>School diary</strong> with the parent-acknowledgement page signed",
+      "<strong>Water bottle</strong> (refillable) — labelled with the child's name",
+      "<strong>Nutritious snack</strong> &amp; lunch box (cafeteria opt-in if registered)",
+      "<strong>Stationery</strong> as per the orientation list — no extra books needed Day 1",
+      "<strong>One change of clothes</strong> for Nursery–KG, in the school bag",
+      "<strong>An emergency contact card</strong> with two numbers, in the front pocket of the bag"
+    ],
+    "closingLine": "We are here every step of the way. Sharda Public School is a community first, and an institution second — and from your child's first morning, you are part of it."
+  },
+  "faq": {
+    "visible": true,
+    "eyebrow": "Admissions FAQ",
+    "title": "The questions parents ask most often.",
+    "intro": "If your question is not here, the admissions office picks up the phone every Mon–Sat between 8:30 AM and 2:30 PM at <a href=\"tel:+917300502640\" style=\"color:var(--amber);\">+91 73005 02640</a>.",
+    "items": [
+      {
+        "question": "What is the last date to apply for Session 2025–26?",
+        "answer": "Admissions for each session run from April to September, and forms are accepted on a rolling basis until classes fill. We strongly recommend applying early; popular classes fill first."
+      },
+      {
+        "question": "Can my child join mid-year — after April?",
+        "answer": "Yes, in Classes I to IX, against any vacancy that may exist. Mid-year admissions follow the same process — enquiry, registration, a short academic interaction and confirmation. You will additionally need the current session's progress reports from the previous school, and a migration certificate if transferring across boards. Class X and XII mid-year admissions are accepted only in exceptional circumstances per CBSE rules."
+      },
+      {
+        "question": "Is there a written entrance test for Nursery, LKG or UKG?",
+        "answer": "No. The pre-school assessment is a 20–30 minute play-based interaction — not a test. We are looking for readiness, curiosity and social comfort, never academic skills. Please do not coach your child or quiz them in advance; it makes them anxious without helping."
+      },
+      {
+        "question": "My child studied in a Hindi-medium school. Can they join SPS?",
+        "answer": "Yes — and many of our current students started exactly that way. SPS is an English-medium school, but our middle and primary teachers are trained to support a transition. Where helpful, we suggest a four-to-six-week language-bridge programme using our remedial track, included in the regular fee. The aim is for your child to feel settled by the end of the first term."
+      },
+      {
+        "question": "What is the medium of instruction at SPS?",
+        "answer": "English is the medium of instruction across all subjects, with Hindi as a compulsory second language up to Class X. In Nursery to Class II classrooms are deliberately bilingual — children move between English and Hindi through the day, with Hindi storytelling protected as a daily practice. Sanskrit, French and Kumaoni Studies are offered as third-language electives in middle school."
+      },
+      {
+        "question": "Are there seats reserved for EWS / weaker sections?",
+        "answer": "The RTE Act, 2009 mandates 25% reservation in entry-level classes of unaided private schools for children from economically weaker sections and disadvantaged groups. The admissions office shares the application window and documents required. We are committed to supporting these admissions wholeheartedly."
+      },
+      {
+        "question": "Does SPS offer school transport? Which areas are covered?",
+        "answer": "Yes. The SPS school bus fleet is GPS-tracked, with female attendants on each bus and certified drivers. Routes cover central Almora, Khatyari, Dwarahat road, Dugalkhola, Mall Road and surrounding pickup points. Pickup-point allocation is confirmed at the time of registration with the transport office."
+      },
+      {
+        "question": "Can I get the fee structure online or over the phone?",
+        "answer": "The full fee structure is shared in person at the admissions office or by email on request, because optional add-ons (transport, cafeteria, kits) materially change the total. We are very happy to send you the complete itemised sheet — please email <a href=\"mailto:admission@shardapublicschool.com\" style=\"color:var(--amber);\">admission@shardapublicschool.com</a> or call us, and we will share it the same day."
+      },
+      {
+        "question": "My child is appearing for Class X boards. Can I apply for Class XI now?",
+        "answer": "Yes. Class XI registration opens before CBSE Class X results are announced; you can submit a provisional registration form now and confirm the seat within 15 days of the result. Stream allocation — Science, Commerce or Humanities — happens through a one-to-one counselling session once results are in."
+      },
+      {
+        "question": "Is there a sibling discount or priority for brothers and sisters of existing students?",
+        "answer": "As a general rule, families with an existing child at SPS are warmly encouraged to apply early — we want to keep brothers and sisters together where we can."
+      }
+    ]
+  },
+  "enquire": {
+    "heading": "Still have a question? <em>The admissions office is one call away.</em>",
+    "link": "tel:+917300502640",
+    "label": "📞 +91 73005 02640"
+  },
+  "stickWidget": {
+    "badge": "Admissions Open",
+    "closeAriaLabel": "Close",
+    "close": "×",
+    "heading": "Session 2025–26 · Limited seats",
+    "text": "Walk-ins welcome at the Senior Branch, Mon–Sat, 8:30 AM – 2:30 PM.",
+    "amberLink": "tel:+917300502640",
+    "amberLabel": "Call now",
+    "waLink": "https://wa.me/917300502640",
+    "waLabel": "WhatsApp"
+  }
+}

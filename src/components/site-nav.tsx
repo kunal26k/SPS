@@ -2,7 +2,10 @@
 
 // Shared website nav. Plain <a> links: each page is a full load with its own page CSS.
 import { useEffect, useRef, useState } from "react";
+import site from "@content/site.json";
 import { siteLinks } from "@/site/links";
+
+const { nav } = site;
 
 type Props = {
   active: string;
@@ -48,11 +51,11 @@ export function SiteNav({ active, overHero = false }: Props) {
     .join(" ");
 
   return (
-    <nav className={className} aria-label="Main">
+    <nav className={className} aria-label={nav.ariaLabel}>
       <button
         type="button"
         className="nav-burger"
-        aria-label="Menu"
+        aria-label={nav.menuLabel}
         aria-expanded={open}
         aria-controls="site-nav-menu"
         ref={burgerRef}
@@ -64,10 +67,10 @@ export function SiteNav({ active, overHero = false }: Props) {
       </button>
       <a href="/" className="nav-logo">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/uploads/SPS-crest.png" alt="Sharda Public School" />
+        <img src={nav.crestImage} alt={nav.crestAlt} />
         <div className="nav-brand">
-          <span className="name">Sharda Public School</span>
-          <span className="motto">Learn • Excel • Perform</span>
+          <span className="name">{nav.brandName}</span>
+          <span className="motto">{nav.brandMotto}</span>
         </div>
       </a>
       <div id="site-nav-menu" className={open ? "nav-center open" : "nav-center"}>
@@ -81,8 +84,8 @@ export function SiteNav({ active, overHero = false }: Props) {
           ))}
         </ul>
       </div>
-      <a href="/admissions#enquire" className="nav-apply">
-        Apply Now
+      <a href={nav.applyLink} className="nav-apply">
+        {nav.applyLabel}
       </a>
     </nav>
   );

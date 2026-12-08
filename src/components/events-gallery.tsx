@@ -5,6 +5,7 @@
 // so the server HTML (every album) matches the first render.
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { CSSProperties, KeyboardEvent as ReactKeyboardEvent, TouchEvent as ReactTouchEvent } from "react";
+import content from "@content/pages/events-gallery.json";
 
 export type Photo = { src: string; thumb: string; alt: string; w: number; h: number };
 export type Album = {
@@ -255,13 +256,13 @@ export function EventsGallery({ albums }: { albums: Album[] }) {
       <header className="eg-hero" data-screen-label="Events & Gallery">
         <div className="eg-hero-in">
           <div>
-            <div className="eyebrow">Events &amp; Gallery</div>
+            <div className="eyebrow">{content.header.eyebrow}</div>
             <h1>
-              A year of <em>moments</em> at SPS
+              {`${content.header.titleBefore} `}
+              <em>{content.header.titleEmphasis}</em>
+              {` ${content.header.titleAfter}`}
             </h1>
-            <p>
-              Assemblies, matches, lab sessions and everyday school life, organised by month.
-            </p>
+            <p>{content.header.intro}</p>
           </div>
           <div className="eg-stats">
             <div>

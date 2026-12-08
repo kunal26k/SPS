@@ -1,0 +1,713 @@
+{
+  "header": {
+    "headPhoto": "/photos/banner-academics.jpg",
+    "headPhotoAlt": "",
+    "crumb": "Home / Academics",
+    "headTag": "CBSE · NCF 2024 & NEP 2020 Aligned",
+    "title": "Rigour with kindness. Mountains of curiosity.",
+    "lede": "CBSE academics in Almora since 2001, taught by faculty drawn from across India and the world — and grounded in the forests, libraries and laboratories of our hill-town campus.",
+    "anchors": [
+      {
+        "link": "#programs",
+        "label": "Programs"
+      },
+      {
+        "link": "#philosophy",
+        "label": "How we teach"
+      },
+      {
+        "link": "#subjects",
+        "label": "Subjects & streams"
+      },
+      {
+        "link": "#arts",
+        "label": "Music, sports & arts"
+      },
+      {
+        "link": "#support",
+        "label": "Student support"
+      },
+      {
+        "link": "#results",
+        "label": "Results"
+      },
+      {
+        "link": "#signature",
+        "label": "Signature programs"
+      },
+      {
+        "link": "#international",
+        "label": "International faculty"
+      },
+      {
+        "link": "#events",
+        "label": "Upcoming events"
+      },
+      {
+        "link": "#faq",
+        "label": "FAQ"
+      }
+    ]
+  },
+  "programs": {
+    "visible": true,
+    "eyebrow": "Programs at a Glance",
+    "title": "An education for every stage.",
+    "intro": "From the first crayon-drawn sun in Nursery to the last viva-voce in Class XII, every stage at SPS is taught by specialists trained for that age — never as a junior version of the next.",
+    "items": [
+      {
+        "cardPhoto": "/photos/acad-primary.jpg",
+        "cardPhotoAlt": "",
+        "pgNum": "01",
+        "heading": "Primary Wing",
+        "grades": "Nursery – Class V",
+        "text": "Play-led foundations in our Lower Campus, with smaller class sizes and a daily rhythm built around storytelling, music, movement and the outdoors.",
+        "pgChecks": [
+          "Activity-led NCF 2024 foundational stage",
+          "Bilingual classrooms (English & Hindi)",
+          "Specialist art, music & PE teachers from Class I",
+          "Daily forest walks and garden time"
+        ]
+      },
+      {
+        "cardPhoto": "/photos/acad-secondary.jpg",
+        "cardPhotoAlt": "",
+        "pgNum": "02",
+        "heading": "Secondary",
+        "grades": "Class VI – X",
+        "text": "The curriculum becomes structured and exam-ready, but stays inquiry-led — projects, lab work and discussion remain the heart of each subject.",
+        "pgChecks": [
+          "Full CBSE curriculum, Class X board prep",
+          "1:20 teacher-student ratio",
+          "AI & Robotics elective from Class VIII",
+          "Olympiad track for Maths, Science & English"
+        ]
+      },
+      {
+        "cardPhoto": "/photos/acad-senior.jpg",
+        "cardPhotoAlt": "",
+        "pgNum": "03",
+        "heading": "Senior Secondary",
+        "grades": "Class XI – XII",
+        "text": "Three streams, structured college counselling, and a quiet seriousness about Class XII boards and entrance exams — without coaching-class culture.",
+        "pgChecks": [
+          "Science · Commerce · Humanities streams",
+          "JEE / NEET / CUET orientation built-in",
+          "One-on-one career counselling",
+          "University application support (India & abroad)"
+        ]
+      }
+    ]
+  },
+  "philosophy": {
+    "visible": true,
+    "eyebrow": "How We Teach",
+    "title": "The SPS Learning Framework.",
+    "intro": "Our pedagogy isn't an imported model with a marketing name. It's a quiet set of habits we have refined since 2001 — articulated here so parents, students and teachers can hold us to it.",
+    "label": "Our Framework",
+    "heading": "Understand. Explore. Express. Refine.",
+    "text": "Every unit at SPS — whether it is Class III on the water cycle or Class XII on integral calculus — moves through four deliberate stages. Children first <strong>understand</strong> the why, then <strong>explore</strong> through hands-on work, then <strong>express</strong> what they have learned in their own words, and finally <strong>refine</strong> through teacher feedback. Memorisation is the very last step — and only when it earns its place.",
+    "core": "Concept > Recall",
+    "ring": [
+      "1 · Understand",
+      "2 · Explore",
+      "3 · Express",
+      "4 · Refine"
+    ],
+    "pillars": [
+      {
+        "num": "I",
+        "heading": "Inquiry Before Answer",
+        "text": "Lessons begin with a question, not a definition. Our teachers are trained to wait — sometimes uncomfortably long — for students to reach for their own hypothesis before any explanation arrives."
+      },
+      {
+        "num": "II",
+        "heading": "Concept Before Rote",
+        "text": "A child who understands <em>why</em> hydrogen and oxygen bond will not need to memorise that water is H₂O. We test understanding first; recall fluency follows from there, naturally and durably."
+      },
+      {
+        "num": "III",
+        "heading": "Skill-First Orientation",
+        "text": "Every subject is taught as a craft. English is reading and writing, not just grammar. Mathematics is reasoning, not just procedure. History is source-handling. We grade how students think, not only what they reproduce."
+      },
+      {
+        "num": "IV",
+        "heading": "Mentor & Student in Partnership",
+        "text": "From Class VI onwards, every student has a faculty mentor who tracks them academically and pastorally for two full years. The relationship is the foundation; the marks follow it."
+      }
+    ],
+    "mark": "“",
+    "quote": "The first time a child says \"wait — I think I see why this works,\" everything else gets easier. My job is mostly to engineer that moment, then get out of the way.",
+    "attrib": "— Ms. Padmini Joshi · Head of Mathematics · 14 years at SPS",
+    "ncfRowHeading": "NCF 2024 & NEP 2020, in our classrooms.",
+    "tag": "Policy in practice",
+    "ncfRowText": "The new framework's emphasis on competency-based learning, multilingualism and experiential pedagogy is not a poster on our staffroom wall — it is the structure of our weekly timetable. Foundational-stage children spend roughly half their day in play-based learning, as NCF 2024 prescribes; middle-school students sit for competency-based assessments alongside conventional tests; and our Class IX–XII students choose subjects across the three traditional streams without rigid silos, in keeping with NEP 2020's flexibility principle. Our internal teacher development calendar runs on these mandates; visiting CBSE inspectors are welcome, every term."
+  },
+  "subjects": {
+    "visible": true,
+    "eyebrow": "Subjects & Curriculum",
+    "title": "What your child will study, year by year.",
+    "intro": "A scannable map of every subject offered at SPS, mapped to the four CBSE stages. We update this each session in line with NCF 2024 guidance and CBSE circulars.",
+    "subjCard1Level": "Foundational & Preparatory",
+    "subjCard1Heading": "Primary Wing",
+    "subjCard1Meta": "Nursery – Class V · Lower Campus",
+    "subjCard1Text": "Nursery and KG follow a fully play-based foundational curriculum — songs, stories, motor games, gardening. From Class III, the day becomes a little more structured, but timetables still protect a long art-and-outdoor block every afternoon.",
+    "subjCard1Block1Label": "Core Subjects",
+    "subjCard1Block1Tags": [
+      "English",
+      "Hindi",
+      "Mathematics",
+      "Environmental Studies",
+      "General Knowledge"
+    ],
+    "subjCard1Block2Label": "Enrichment & Specialist",
+    "subjCard1Block2Tags": [
+      "Music",
+      "Visual Art",
+      "Theatre"
+    ],
+    "subjCard1Block2Tags2": [
+      "PE & Movement",
+      "Library Hour",
+      "Computer Literacy (III–V)"
+    ],
+    "subjCard2Level": "Middle Stage",
+    "subjCard2Heading": "Middle School",
+    "subjCard2Meta": "Class VI – VIII · Upper Campus",
+    "subjCard2Text": "The full CBSE middle-school curriculum, taught with thematic, project-based units that cut across subjects every term — for example, \"Water\" connects Geography, Biology and a Hindi essay assignment in Class VII.",
+    "subjCard2Block1Label": "CBSE Subjects",
+    "subjCard2Block1Tags": [
+      "English",
+      "Hindi",
+      "Mathematics",
+      "Science",
+      "Social Science",
+      "Computer Applications"
+    ],
+    "subjCard2Block2Label": "Third Language (Class VI elective)",
+    "subjCard2Block2Tags": [
+      "Sanskrit",
+      "French",
+      "Kumaoni Studies"
+    ],
+    "subjCard2Block3Label": "Enrichment",
+    "subjCard2Block3Tags": [
+      "Art & Design",
+      "Music",
+      "Theatre"
+    ],
+    "subjCard2Block3Tags2": [
+      "AI & Robotics (Class VIII)",
+      "Sports Specialisation"
+    ],
+    "subjCard3Level": "Secondary Stage",
+    "subjCard3Heading": "Secondary",
+    "subjCard3Meta": "Class IX – X · Board preparation begins",
+    "subjCard3Text": "The full CBSE Secondary curriculum, taught with intent. Our 1:20 ratio means every student gets focused board-exam coaching <em>inside</em> the regular school day — no after-school dependency on outside tuition.",
+    "subjCard3Block1Label": "Compulsory",
+    "subjCard3Block1Tags": [
+      "English (Language & Literature)",
+      "Hindi",
+      "Mathematics (Standard / Basic)",
+      "Science",
+      "Social Science"
+    ],
+    "subjCard3Block2Label": "Skill / Optional Subjects",
+    "subjCard3Block2Tags": [
+      "AI",
+      "Information Technology",
+      "Sanskrit",
+      "French",
+      "Physical Education"
+    ],
+    "subjCard3Block3Label": "Built into the Timetable",
+    "subjCard3Block3Tags": [
+      "Pre-board cycles (Sept & Dec)",
+      "Board-style Saturday papers",
+      "Concept-clinic mentor hours"
+    ],
+    "subjCard4Level": "Senior Secondary Stage",
+    "subjCard4Heading": "Senior Secondary",
+    "subjCard4Meta": "Class XI – XII · Three streams, flexible electives",
+    "subjCard4Text": "Students choose a stream at the end of Class X after a structured counselling cycle. Cross-stream electives (e.g., Mathematics in Humanities, Psychology in Science) are permitted where the timetable allows.",
+    "subjCard4Label": "All streams take",
+    "subjCard4Text2": "English Core",
+    "subjCard4Forest": "Physical Education",
+    "subjCard4Amber": "General Studies seminar (Friday)",
+    "stream1Ribbon": "Science Stream",
+    "stream1Heading": "Science",
+    "stream1Items": [
+      "Physics",
+      "Chemistry",
+      "Biology <em>or</em> Mathematics",
+      "Computer Science <em>or</em> Informatics Practices",
+      "Optional: Psychology, Physical Education"
+    ],
+    "stream1ChecklistLabel": "Career paths",
+    "stream1Careers": "Engineering & technology (JEE), medicine and life-sciences (NEET), pure sciences, data science, design, defence services and increasingly, climate and Himalayan-ecology research.",
+    "stream2Ribbon": "Commerce Stream",
+    "stream2Heading": "Commerce",
+    "stream2Items": [
+      "Accountancy",
+      "Business Studies",
+      "Economics",
+      "Mathematics <em>or</em> Informatics Practices",
+      "Optional: Entrepreneurship, Physical Education"
+    ],
+    "stream2ChecklistLabel": "Career paths",
+    "stream2Careers": "Chartered accountancy, BBA & B.Com programmes, finance and banking, economics honours at top DU colleges, entrepreneurship, hospitality management and CUET-led liberal arts at Ashoka, FLAME and beyond.",
+    "stream3Ribbon": "Humanities Stream",
+    "stream3Heading": "Humanities & Arts",
+    "stream3Items": [
+      "History",
+      "Geography",
+      "Political Science",
+      "Psychology <em>or</em> Sociology",
+      "Optional: Mathematics, Fine Arts, Economics"
+    ],
+    "stream3ChecklistLabel": "Career paths",
+    "stream3Careers": "Law (CLAT), civil services, journalism & media, psychology, design, international relations, public policy, and humanities programmes at LSR, St. Stephen's, Ashoka, Edinburgh and beyond."
+  },
+  "arts": {
+    "visible": true,
+    "eyebrow": "Music · Sports · Arts",
+    "title": "Six afternoons a week of something else.",
+    "intro": "Co-curricular hours are not optional add-ons at SPS — they are timetabled, taught by specialists, and graded on the report card. Every student picks a music programme, a sport, and one creative discipline each year.",
+    "items": [
+      {
+        "image": "/photos/acad-swimming.jpg",
+        "imageAlt": "Swimming",
+        "caption": "Swimming"
+      },
+      {
+        "image": "/photos/acad-yoga.jpg",
+        "imageAlt": "Yoga",
+        "caption": "Yoga"
+      },
+      {
+        "image": "/photos/acad-taekwondo.jpg",
+        "imageAlt": "Taekwondo",
+        "caption": "Taekwondo"
+      },
+      {
+        "image": "/photos/acad-art.jpg",
+        "imageAlt": "Art & Craft",
+        "caption": "Art & Craft"
+      }
+    ],
+    "artCard1Glyph": "♪",
+    "artCard1Heading": "Music",
+    "artCard1Grades": "Nursery – Class XII",
+    "artCard1Text": "Vocal (Hindustani & Western), keyboard, guitar, tabla and the school choir. Trinity College London grade examinations offered annually for guitar and keyboard, with on-campus assessment.",
+    "artCard2Glyph": "≈",
+    "artCard2Heading": "Swimming",
+    "artCard2Grades": "Class III – XII (May–Sept)",
+    "artCard2Text": "A 25-metre, four-lane heated pool at the Upper Campus, with two certified coaches. Levels 1–4 progression from beginner to inter-school competitive squad. Mandatory water-safety module for Class III.",
+    "artCard3Glyph": "⚲",
+    "artCard3Heading": "Sports & Athletics",
+    "artCard3Grades": "All grades",
+    "artCard3Text": "Cricket, football, basketball, badminton, table tennis, athletics, and seasonal Himalayan sports — trekking, rock-climbing and skiing (Auli, winter). Inter-house tournaments every term.",
+    "artCard4Glyph": "𝝙",
+    "artCard4Heading": "Dance",
+    "artCard4Grades": "Class I – XII",
+    "artCard4Text": "Classical (Kathak), Indian folk including Kumaoni Choliya, and contemporary. Annual production showcased at Founders' Day. Senior students may choose dance as a CBSE elective for Class XI–XII.",
+    "artCard5Glyph": "▣",
+    "artCard5Heading": "Theatre & Acting",
+    "artCard5Grades": "Class IV – XII",
+    "artCard5Text": "A weekly theatre studio led by a NSD-trained director. Two full-cast productions per year — one in English, one in Hindi — performed at the Almora town auditorium for the wider community.",
+    "artCard6Glyph": "▶",
+    "artCard6Heading": "Film-making",
+    "artCard6Grades": "Class IX – XII",
+    "artCard6Text": "An elective in scriptwriting, cinematography, editing and sound design. Senior students produce a 15-minute documentary every year, often on Kumaon's vanishing crafts, screened at the SPS Hill Film Festival in February.",
+    "artCard7Glyph": "▦",
+    "artCard7Heading": "Visual Art & Craft",
+    "artCard7Grades": "All grades",
+    "artCard7Text": "Drawing, painting, ceramics and printmaking taught from a bright, north-facing studio. Senior students may submit a portfolio for CBSE Painting (Code 049) at Class XII.",
+    "artCard8Glyph": "✣",
+    "artCard8Heading": "Houses & Leadership",
+    "artCard8Grades": "Class V onwards",
+    "artCard8Text": "Four houses — Nanda, Trishul, Panchachuli, Shivling — competing across debate, quiz, sport, music and service. Captaincies elected by peers; mentor-supported, not staff-imposed."
+  },
+  "support": {
+    "visible": true,
+    "eyebrow": "Academic Support & Student Success",
+    "title": "No child is left to struggle quietly.",
+    "intro": "Strong schools do not just produce toppers — they catch the child who needs an extra hour after class, and gently push the one who could go further. Here is how we do both, in the open, with the parent on board.",
+    "items": [
+      {
+        "icon": "R",
+        "heading": "Remedial & Catch-up classes",
+        "text": "Subject-wise small-group sessions held twice a week after school, free of cost, for students whose internal assessments suggest they need a steadier pace. Attendance is invited, never punitive — and is reviewed each term with the parent and the class teacher.",
+        "who": "Who: Classes IV – XII · By teacher recommendation"
+      },
+      {
+        "icon": "G",
+        "heading": "Gifted-student enrichment",
+        "text": "Saturday morning enrichment for students excelling in Maths, Science, Languages or the Humanities — Olympiad preparation, advanced reading lists, supervised research projects, and visiting-scholar masterclasses each quarter.",
+        "who": "Who: Classes VI – XII · By teacher nomination"
+      },
+      {
+        "icon": "M",
+        "heading": "One-on-one mentor cadence",
+        "text": "Every student from Class VI is assigned a faculty mentor who meets them privately for 20 minutes once a fortnight in the middle school, and once a week through Classes XI–XII. Notes from these conversations stay confidential within the academic team.",
+        "who": "Cadence: Fortnightly (VI–X) · Weekly (XI–XII)"
+      },
+      {
+        "icon": "P",
+        "heading": "Pre-board & mock-exam cycle",
+        "text": "For Class X and XII, three full pre-board cycles are conducted — September, December and January — each one in board-exact format, paper pattern and timing. Detailed item-analysis is shared with both student and parent within ten days of each cycle.",
+        "who": "Where: Classes X & XII · 3 cycles per year"
+      },
+      {
+        "icon": "C",
+        "heading": "Parent communication rhythm",
+        "text": "Two formal Parent–Teacher meetings per term, monthly digital progress notes via the SPS Parent Portal, and a 24-hour reply commitment on email from class teachers. Report cards include both grades <em>and</em> a written paragraph from each subject teacher.",
+        "who": "Cadence: 2 PTMs / term · Monthly digital updates"
+      },
+      {
+        "icon": "W",
+        "heading": "Wellbeing & counselling",
+        "text": "Two full-time counsellors on each campus — accessible to children at any time, on a walk-in basis, with parent involvement only where appropriate and consented. A weekly social-emotional learning class is timetabled for every grade up to Class IX.",
+        "who": "Walk-in · Confidential · Free"
+      }
+    ],
+    "heading": "Academic integrity, plainly stated.",
+    "tag": "SPS Honour Code",
+    "text": "We expect honest work — in classrooms, in homework, in laboratories and in board examinations. Plagiarism, exam misconduct and AI-generated submissions presented as one's own are taken seriously and addressed first as a teaching moment, then if recurring, through a published disciplinary process. The intent is always to grow a child's character; the consequence is always proportionate."
+  },
+  "results": {
+    "visible": true,
+    "eyebrow": "Academic Outcomes",
+    "title": "Consistently top CBSE results in the region for over a decade.",
+    "intro": "Numbers below are the school's own reporting; full mark sheets and CBSE-issued certificates are available for parents to verify on appointment.",
+    "items": [
+      {
+        "num": "100%",
+        "label": "Class X & XII pass rate · 5 consecutive years"
+      },
+      {
+        "num": "1:20",
+        "label": "Teacher–student ratio · individual attention in every class"
+      },
+      {
+        "num": "42",
+        "label": "Students above 95% aggregate · Class X & XII combined, 2023–24"
+      },
+      {
+        "num": "10+",
+        "label": "Years of top CBSE results in the region"
+      }
+    ],
+    "heading": "Recent CBSE board results — for parent review",
+    "subtitle": "A snapshot of the last three sessions. Confirm any line item against the original mark sheet on file with the academics office.",
+    "resultsTableItems": [
+      "Session",
+      "Class",
+      "Students appeared",
+      "Pass rate",
+      "School avg.",
+      "Highest",
+      "Subject toppers"
+    ],
+    "items2": [
+      {
+        "items": [
+          "2024–25",
+          "X",
+          "128"
+        ],
+        "ok": "100%",
+        "pcts": [
+          "89.1%",
+          "99.0%"
+        ],
+        "cell": "4"
+      },
+      {
+        "items": [
+          "2023–24",
+          "XII",
+          "104"
+        ],
+        "ok": "100%",
+        "pcts": [
+          "86.2%",
+          "98.2%"
+        ],
+        "cell": "3"
+      },
+      {
+        "items": [
+          "2023–24",
+          "X",
+          "121"
+        ],
+        "ok": "100%",
+        "pcts": [
+          "88.6%",
+          "98.8%"
+        ],
+        "cell": "6"
+      },
+      {
+        "items": [
+          "2022–23",
+          "XII",
+          "98"
+        ],
+        "ok": "100%",
+        "pcts": [
+          "85.9%",
+          "97.8%"
+        ],
+        "cell": "4"
+      }
+    ],
+    "amberLink": "mailto:contact@shardapublicschool.com?subject=Result%20and%20report%20card%20confirmation",
+    "amberLabel": "Confirm my child's result & report card",
+    "link": "mailto:contact@shardapublicschool.com",
+    "label": "Email the academics office",
+    "destinationsHeading": "Where our graduates go",
+    "destinationsSubtitle": "A partial list from the last three graduating classes. Roughly 18% of every batch goes on to study abroad.",
+    "destCells": [
+      {
+        "name": "IIT Madras",
+        "location": "B.Tech"
+      },
+      {
+        "name": "IIT Jodhpur",
+        "location": "B.Tech"
+      },
+      {
+        "name": "AIIMS Rishikesh",
+        "location": "MBBS"
+      },
+      {
+        "name": "St. Stephen's, DU",
+        "location": "Honours"
+      },
+      {
+        "name": "Lady Shri Ram, DU",
+        "location": "Honours"
+      },
+      {
+        "name": "Ashoka University",
+        "location": "Liberal Arts"
+      },
+      {
+        "name": "NIT Uttarakhand",
+        "location": "B.Tech"
+      },
+      {
+        "name": "NIFT",
+        "location": "Design"
+      },
+      {
+        "name": "Univ. of Edinburgh",
+        "location": "UK · UG"
+      },
+      {
+        "name": "Univ. of Melbourne",
+        "location": "AUS · UG & PG"
+      }
+    ],
+    "destNote": "More to be added as the 2024–25 cohort confirms admissions through the summer.",
+    "geog": "A small school in the Kumaon hills sending children, year after year, to the institutions other schools build entire brochures around — that is the quiet thing we are most proud of."
+  },
+  "signature": {
+    "visible": true,
+    "eyebrow": "Signature Academic Programs",
+    "title": "Five things you'll only find at SPS.",
+    "intro": "Built carefully over the years, these programmes are how we go beyond the CBSE syllabus without abandoning it.",
+    "items": [
+      {
+        "num": "01",
+        "heading": "The SPS Olympiad Track",
+        "level": "Class V – XII · Maths · Science · English",
+        "text": "Identified through internal screening tests each August, students opt-in to a structured year-long preparation cycle for SOF, NSO, IMO, NSEC and English Olympiad. Sessions are taught by our subject heads, supplemented by visiting trainers from Delhi twice a term — never at the cost of school work.",
+        "label": "What students gain",
+        "value": "A taste for problems that don't have neat one-mark answers — and a record of national-level performance that strengthens college applications."
+      },
+      {
+        "num": "02",
+        "heading": "AI & Robotics Elective Track",
+        "level": "Class VIII – XII · Project-based",
+        "text": "The AI Lab is not a cupboard of kits — it is a working studio with a 3D printer, soldering bay, microcontrollers and a small server cluster. Students complete one capstone project a year, supervised by faculty trained at IIT Roorkee, and the senior team competes annually at WRO and Atal Tinkering Marathons.",
+        "label": "What students gain",
+        "value": "A working portfolio of built things — and the confidence to say \"I made this\" in any college interview."
+      },
+      {
+        "num": "03",
+        "heading": "Reading & Research Programme",
+        "level": "Class III – XII · Library-led",
+        "text": "The SPS Library is staffed by two full-time librarians and runs a graded reading challenge every term, an annual book fair with regional publishers, and at least two author visits a year. From Class VIII onwards, every student undertakes one long-form research project annually — properly cited, peer-reviewed and bound.",
+        "label": "What students gain",
+        "value": "A reading habit they take with them — and the rare ability to write a real research paper before college."
+      },
+      {
+        "num": "04",
+        "heading": "Career Counselling & College Readiness",
+        "level": "Class XI – XII · 1:1 cadence",
+        "text": "Two qualified counsellors guide students through stream selection (end of Class X), aptitude profiling (start of Class XI) and the full application cycle for JEE, NEET, CLAT, CUET, and overseas applications (UCAS, Common App). Mock interviews, SOP feedback and parent-included planning sessions are built into the schedule.",
+        "label": "What students gain",
+        "value": "Clarity about what comes after Class XII — and a plan, written down, that the family can hold onto."
+      },
+      {
+        "num": "05",
+        "heading": "Environmental & Community Learning",
+        "level": "All grades · Curriculum-linked",
+        "text": "Our setting is the syllabus. Students study river systems on the Kosi, glacial geomorphology at Pindari, and Kumaoni folk-architecture in the village of Kasar Devi. Class IX onwards, each student commits to 30 hours of community service annually — with a partner village school, an Almora animal shelter, or a heritage-restoration trust.",
+        "label": "What students gain",
+        "value": "An education rooted in a place — and the habit of showing up for a community beyond their own."
+      }
+    ]
+  },
+  "international": {
+    "visible": true,
+    "eyebrow": "Visiting & International Faculty",
+    "title": "Teachers who carry the world to Almora.",
+    "intro": "Each year SPS hosts one full-residency international educator and three to four shorter-term visiting faculty. They teach alongside our staff for a full term, train our teachers in their subject area, and leave a piece of their classroom behind.",
+    "badge": "Joining · August 2026",
+    "intlText": [
+      "Our 2026–27 visiting educator is Dr. Eleanor Whitcombe, joining us from the University of Cambridge as <strong>SPS Visiting Fellow in English &amp; Creative Writing</strong>. She will teach Class IX English for one term, run a Saturday creative-writing studio for Classes X–XII, and lead a fortnight of professional-development sessions for our middle-school humanities team.",
+      "Past international fellowships at SPS have included a French art historian (2024), a Singaporean robotics-curriculum lead (2023), and a Toronto-trained early-childhood specialist (2022) who now informs our Foundational Stage practice.",
+      "Visiting faculty teach <em>alongside</em> our regular teachers, never instead of them. Our students gain a window into another way of thinking; our staff gain a sustained masterclass."
+    ],
+    "intlPortrait": "EW",
+    "name": "Dr. Eleanor Whitcombe",
+    "tourItem": "Visiting Fellow · English & Creative Writing",
+    "items": [
+      {
+        "label": "From",
+        "value": "University of Cambridge, UK"
+      },
+      {
+        "label": "Joining",
+        "value": "August 2026 · Term I"
+      },
+      {
+        "label": "Teaches",
+        "value": "Class IX English · Sr. Writing Studio"
+      },
+      {
+        "label": "Specialism",
+        "value": "Modern poetry & narrative non-fiction"
+      }
+    ],
+    "quote": "\"What drew me to SPS was the seriousness with which children are taught to read closely — and the silence of these mountains, in which I think they will write very well.\""
+  },
+  "events": {
+    "visible": true,
+    "eyebrow": "Upcoming Events",
+    "title": "What's next on the academic calendar.",
+    "intro": "Open events, exams and showcases through the next term. Parents are warmly invited unless an event is marked closed.",
+    "event1Day": "14",
+    "event1MonthYear": "May 2026",
+    "event1Pill": "Academic",
+    "event1Heading": "Class XII Result Reading & PTM",
+    "event1Where": "Senior Block, 9:30 am · By appointment",
+    "event1Text": "Individual mark-sheet review with the class teacher and counsellor. Stream-wise university counselling sessions in the afternoon.",
+    "event1Who": "For: Class XII parents & students",
+    "event2Day": "22",
+    "event2MonthYear": "May 2026",
+    "event2Pill": "Cultural",
+    "event2Heading": "SPS Hill Film Festival 2026",
+    "event2Where": "Almora Town Auditorium · 4:00 pm",
+    "event2Text": "Student-made documentaries on Kumaoni crafts, water and migration. Ten short films, two feature shorts. Open to the wider Almora community.",
+    "event2Who": "For: All families & public",
+    "items": [
+      {
+        "day": "02",
+        "monthYear": "Jun 2026",
+        "pill": "Academic",
+        "heading": "Olympiad Orientation 2026–27",
+        "where": "Lab Block, 11:00 am",
+        "text": "For students newly inducted to the Olympiad track and their parents. Year plan, exam calendar, expected commitment, and Q&A with the subject heads.",
+        "who": "For: Classes V – XI"
+      },
+      {
+        "day": "15",
+        "monthYear": "Jul 2026",
+        "pill": "Academic",
+        "heading": "Welcome to Dr. Whitcombe",
+        "where": "Sr. Library · 10:00 am",
+        "text": "A reading and conversation with our Visiting Fellow in English from Cambridge, on her first week on campus. Senior students and humanities staff invited.",
+        "who": "For: Classes IX – XII"
+      }
+    ],
+    "event5Day": "28",
+    "event5MonthYear": "Aug 2026",
+    "event5Pill": "Sport",
+    "event5Heading": "Inter-house Aquatic Meet",
+    "event5Where": "Upper Campus Pool · 2:00 pm",
+    "event5Text": "The four houses compete across freestyle, breaststroke, butterfly and mixed relay. Refreshments served on the pool deck for visiting families.",
+    "event5Who": "For: Class III onwards · Parents welcome",
+    "event6Day": "19",
+    "event6MonthYear": "Sep 2026",
+    "event6Pill": "Academic",
+    "event6Heading": "Pre-board Cycle I — Class X & XII",
+    "event6Where": "Examination halls · Closed",
+    "event6Text": "The first of three pre-board cycles for boards-bound students. Item-analysed reports issued within ten working days, followed by individual remediation plans.",
+    "event6Who": "For: Classes X & XII · Closed"
+  },
+  "visit": {
+    "visible": true,
+    "label": "Coming on a Campus Visit?",
+    "heading": "Five things to ask the academics team.",
+    "text": "We mean these as honest prompts for the conversation — not gotchas. Any school worth your child's eleven years should answer each of them clearly.",
+    "ctaLink": "/admissions#visit",
+    "ctaLabel": "Schedule a visit",
+    "items": [
+      "<strong>What does a regular Tuesday look like in Class IV (or my child's grade)?</strong> Don't ask about the philosophy — ask about the timetable.",
+      "<strong>How are children who fall behind academically supported, with a specific example?</strong> The answer should be unhesitating and specific.",
+      "<strong>What is your stance on outside tuition for board classes?</strong> SPS's view: it should not be necessary. Hear ours; hear theirs.",
+      "<strong>How is parent-teacher communication handled outside of formal PTMs?</strong> Look for cadence, not promises.",
+      "<strong>Show me last year's Class XII results, line by line — not just the average.</strong> A confident school will offer this before you ask."
+    ]
+  },
+  "faq": {
+    "visible": true,
+    "eyebrow": "Academic FAQ",
+    "title": "The questions parents ask most often.",
+    "intro": "Brief, plain answers. If something is missing here, the school office will pick up the phone — Mon–Sat, 8:30 am – 2:30 pm, on 05962 236611.",
+    "items": [
+      {
+        "question": "How much homework does my child get each evening?",
+        "answer": "By design, never more than 30 minutes a day in Classes I–III, an hour in IV–V, ninety minutes in VI–VIII, and roughly two hours in IX–XII. Weekend homework is restricted to project work and reading. If your child is regularly exceeding this, please tell the class teacher — that is information we want."
+      },
+      {
+        "question": "Will my child need outside tuition or coaching to do well in board exams?",
+        "answer": "It should not be necessary. Our 1:20 ratio, in-school remedial support, three pre-board cycles and Saturday concept clinics are designed precisely so that the school is enough. If a family chooses additional outside coaching, we ask them to share that with the class teacher so the schedules can be balanced — but we do not require, recommend, or partner with outside coaching institutes."
+      },
+      {
+        "question": "Can I see real Class X / XII results, not just averages?",
+        "answer": "Yes — on appointment with the academics office, we share the full anonymised result-strip for each of the last five sessions, along with subject-wise distribution. We do not publish topper photos online, but we are happy to walk parents through the numbers in detail."
+      },
+      {
+        "question": "What is the language of instruction?",
+        "answer": "English is the medium of instruction across all subjects, with Hindi as a compulsory second language up to Class X and an option at Class XI–XII. Classes Nursery–II are deliberately bilingual — children move between English and Hindi through the day, with Hindi storytelling protected as a daily practice. Sanskrit, French and Kumaoni Studies are offered as third-language electives in middle school."
+      },
+      {
+        "question": "What is the school's policy on phones and digital devices?",
+        "answer": "Personal mobile phones are not permitted on campus from Nursery to Class X. Senior students (XI–XII) may carry a phone but must deposit it at the start of the day. Tablets and laptops are issued by the school for specific assignments and used inside the classroom under supervision. Parents can reach a child during the day through the school office; we will fetch them."
+      },
+      {
+        "question": "How are reports and progress shared with parents?",
+        "answer": "Two formal Parent–Teacher meetings per term, plus monthly digital progress notes through the SPS Parent Portal. Term reports include numerical grades, written comments from each subject teacher, and a separate \"habits and effort\" rating that is not part of the academic average. Class teachers commit to replying to parent emails within one working day."
+      },
+      {
+        "question": "How do you approach AI and ChatGPT in academic work?",
+        "answer": "We teach with it, not against it. From Class VIII, students learn to use AI tools transparently, with citation. Submitting AI-generated work as one's own remains a violation of our honour code; using AI to brainstorm, summarise or check is permitted and supervised. Class XII students attend a dedicated session on AI ethics each year."
+      },
+      {
+        "question": "How are mid-year admissions handled academically?",
+        "answer": "A short diagnostic is conducted in English and Mathematics on admission. Where gaps are identified, the academics office prepares a four-to-six-week catch-up plan, often including the remedial track and a designated faculty mentor. We aim, in every case, to have a mid-year admit caught up to the class within one term — and we keep parents updated weekly."
+      }
+    ]
+  },
+  "ctaStrip": {
+    "heading": "Have a question this page didn't answer? <em>Write to academics directly.</em>",
+    "link": "mailto:contact@shardapublicschool.com",
+    "label": "Email academics →"
+  }
+}

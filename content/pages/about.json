@@ -1,0 +1,161 @@
+{
+  "header": {
+    "headPhoto": "/photos/banner-about.jpg",
+    "headPhotoAlt": "",
+    "crumb": "Home / About",
+    "title": "A school of excellence in the Deodar forests of Almora.",
+    "lede": "Everything you need to know about Sharda Public School — how to reach us, who leads us, how admissions work, and what our families and alumni have to say."
+  },
+  "contact": {
+    "visible": true,
+    "eyebrow": "School Contact",
+    "title": "Reach the front office.",
+    "intro": "Two campuses, one front office. For admissions, call or WhatsApp the admissions number, or visit the Senior Branch during office hours.",
+    "cardTitle": "Sharda Public School",
+    "cardSubtitle": "Front Office & General Enquiries",
+    "juniorLabel": "Junior Branch",
+    "juniorClasses": "Nursery – Class V",
+    "juniorAddressLine1": "Khatyari, Khagmara Kote,",
+    "juniorAddressLine2": "Almora — 263601, Uttarakhand",
+    "seniorLabel": "Senior Branch",
+    "seniorClasses": "Class VI – XII",
+    "seniorAddressLine1": "Near Circuit House, Dugalkhola,",
+    "seniorAddressLine2": "Almora — 263601, Uttarakhand",
+    "seniorNote": "The admissions office is at the Senior Branch.",
+    "phoneLabel": "Phone",
+    "emailLabel": "Email",
+    "admissionsLabel": "Admissions",
+    "affiliationLabel": "Affiliation",
+    "affiliationBoard": "Central Board of Secondary Education",
+    "mapPin": "◉ Almora · Kumaon",
+    "mapTitle": "Find us in the hills.",
+    "mapText": "Two campuses in Almora: the Junior Branch at Khatyari for Nursery to Class V, and the Senior Branch near Circuit House, Dugalkhola, for Classes VI to XII. Admissions visits are at the Senior Branch.",
+    "mapCaption": "Khatyari · Dugalkhola · Almora",
+    "mapFacts": [
+      { "label": "Junior Branch", "value": "Khatyari · Nursery–V" },
+      { "label": "Senior Branch", "value": "Dugalkhola · VI–XII" }
+    ],
+    "mapPhoto": "/photos/about-hills.jpg",
+    "mapPhotoAlt": "The school campus with the Kumaon hills behind"
+  },
+  "principal": {
+    "visible": true,
+    "eyebrow": "Principal's Office",
+    "title": "A word from our Principal.",
+    "nameCardTitle": "Principal",
+    "quote": "\"I assure that the doors of our Institution will always be open to both students and their parents.\"",
+    "paragraphs": [
+      "It is both an honour and a privilege to serve as the Principal of Sharda Public School, an esteemed institution renowned for its commitment to excellence and its continuous efforts to establish the highest standards of education in Almora.",
+      "In addition to my goal of being an effective administrator, I aspire to be a trusted mentor, friend, philosopher, and guide to our students — someone they can rely on and trust as they grow and realise their potential in various fields of education."
+    ],
+    "emailLabel": "Email",
+    "officeLabel": "School Office",
+    "meetingsLabel": "Meetings",
+    "meetingsValue": "By appointment",
+    "buttonLabel": "Request an appointment →"
+  },
+  "admissions": {
+    "visible": true,
+    "eyebrow": "How to Get Admission",
+    "title": "Four steps from enquiry to enrolment.",
+    "intro": "Admissions for Session 2025–26 are open from Nursery to Class XI. Age criteria, what happens on assessment day, fees and FAQs are all on the admissions page.",
+    "asideTitle": "At a glance",
+    "asideText": "The admissions office is at the Senior Branch, near Circuit House, Dugalkhola. Walk-ins are welcome; a call or WhatsApp lets us arrange a teacher and a class to visit.",
+    "keyFacts": [
+      { "label": "Session", "value": "2025–26" },
+      { "label": "Classes open", "value": "Nursery – XI" },
+      { "label": "Office hours", "value": "Mon–Sat · 8:30–2:30" },
+      { "label": "Where", "value": "Senior Branch" }
+    ],
+    "buttonLabel": "Read the admissions guide",
+    "buttonLink": "/admissions",
+    "steps": [
+      { "number": "01", "meta": "Step One", "title": "Enquiry & school visit.", "text": "Visit our campus or connect with us to understand our programs and environment." },
+      { "number": "02", "meta": "Step Two", "title": "Registration.", "text": "Collect the admission form and submit it with the required documents." },
+      { "number": "03", "meta": "Step Three", "title": "Interaction / assessment.", "text": "A brief, age-appropriate interaction or assessment to understand class readiness." },
+      { "number": "04", "meta": "Step Four", "title": "Verification & confirmation.", "text": "Admission is finalised after document verification and fee submission." }
+    ]
+  },
+  "help": {
+    "visible": true,
+    "eyebrow": "Help & Support",
+    "title": "Who to call for what.",
+    "subtitle": "Call the admissions line for anything about joining SPS, or the school office for everything else. Admissions office hours:",
+    "lines": [
+      { "icon": "A", "name": "Admissions", "note": "Enquiries, visits, forms · also on WhatsApp" },
+      { "icon": "O", "name": "School Office", "note": "General enquiries" },
+      { "icon": "O", "name": "School Office", "note": "Alternate line" },
+      { "icon": "O", "name": "School Office", "note": "Alternate line" }
+    ],
+    "extraTitle": "Can't find what you need?",
+    "extraBefore": "Write to",
+    "extraAfter": "— every email is read by a person and routed to the right office.",
+    "feedbackEyebrow": "Give Feedback",
+    "feedbackTitle": "Tell us how we're doing.",
+    "feedbackSubtitle": "Compliments, complaints, suggestions — all of it goes to the Principal's office and the relevant Head of School. We respond to every signed message within five working days."
+  },
+  "testimonials": {
+    "visible": true,
+    "eyebrow": "Testimonials",
+    "title": "Voices from our community.",
+    "intro": "Parents, students and alumni in their own words. We pick a fresh set every term — these are from the spring of 2026.",
+    "quoteMark": "\"",
+    "items": [
+      {
+        "stars": "★ ★ ★ ★ ★",
+        "quote": "What sets Sharda apart isn't the mountains — it's how the teachers know every child. Our daughter went from anxious about Maths to leading her class quiz team in two years.",
+        "initials": "RK",
+        "tone": "",
+        "name": "Reema & Karan Bisht",
+        "role": "Parents · Class VII & Class III"
+      },
+      {
+        "stars": "★ ★ ★ ★ ★",
+        "quote": "The Himalayan Education programme isn't a gimmick. Six days at base camp taught me more about leadership and patience than any classroom ever did. I miss the school every day at college.",
+        "initials": "AT",
+        "tone": "amber",
+        "name": "Aarav Tiwari",
+        "role": "Alumnus · Class of 2024 · IIT Roorkee"
+      },
+      {
+        "stars": "★ ★ ★ ★ ★",
+        "quote": "Admissions was the most respectful process I've been through as a parent. No hidden fees, no donations, just a quiet conversation about what's right for my son. That alone told me a lot about the school.",
+        "initials": "MS",
+        "tone": "navy",
+        "name": "Meera Shah",
+        "role": "Parent · Class XI (new admit)"
+      },
+      {
+        "stars": "★ ★ ★ ★ ☆",
+        "quote": "Teaching here for nine years has been the steadiest, most dignified work of my career. The school protects classroom time fiercely, and that lets us actually teach.",
+        "initials": "PJ",
+        "tone": "",
+        "name": "Prof. Padmini Joshi",
+        "role": "Faculty · Department of Literature"
+      },
+      {
+        "stars": "★ ★ ★ ★ ★",
+        "quote": "I came for the boarding and stayed for the choir. Every house sings on Founder's Day and I still cry when I hear our school song. Sharda is a place that holds you, gently.",
+        "initials": "SN",
+        "tone": "amber",
+        "name": "Saachi Negi",
+        "role": "Class XII · Boarder since Class VI"
+      },
+      {
+        "stars": "★ ★ ★ ★ ★",
+        "quote": "We compared four schools across Uttarakhand. Sharda was the only one where the Principal sat down with us herself, asked about our son's hobbies, and remembered his name when we visited again three months later.",
+        "initials": "VR",
+        "tone": "navy",
+        "name": "Vikram Rawat",
+        "role": "Parent · Class IV"
+      }
+    ]
+  },
+  "ctaStrip": {
+    "titleBefore": "Still have questions?",
+    "titleEmphasis": "We'd rather you ask",
+    "titleAfter": "than wonder.",
+    "buttonLabel": "Talk to admissions",
+    "buttonLink": "/admissions#enquire"
+  }
+}

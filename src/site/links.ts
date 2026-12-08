@@ -1,8 +1,4 @@
-// Primary website navigation, shared by the nav and footer.
-export const siteLinks = [
-  { href: "/", label: "Home" },
-  { href: "/academics", label: "Academics" },
-  { href: "/admissions", label: "Admissions" },
-  { href: "/events-gallery", label: "Events & Gallery" },
-  { href: "/about", label: "About" },
-];
+// Primary website navigation, shared by the nav and footer. Edit it in content/site.json.
+import site from "@content/site.json";
+
+export const siteLinks: { href: string; label: string }[] = site.nav.links;

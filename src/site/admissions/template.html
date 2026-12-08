@@ -1,0 +1,328 @@
+<!-- ═══ OPEN BAR ═══ -->
+  <div class="open-bar">
+    <div class="lt">
+      <div class="pulse"></div>
+      <p>{{{openBar.text}}}</p>
+    </div>
+    <div class="rt">
+      <a class="call" href="{{openBar.callLink}}">{{openBar.callLabel}}</a>
+      <a class="wa" href="{{openBar.waLink}}">{{openBar.waLabel}}</a>
+    </div>
+  </div>
+
+  <!-- ═══ HEADER ═══ -->
+  <header class="page-head">
+    <img class="head-photo" src="{{header.headPhoto}}" alt="{{header.headPhotoAlt}}" fetchpriority="high" />
+    <div class="crumb">{{header.crumb}}</div>
+    <span class="head-tag">{{header.headTag}}</span>
+    <h1>{{header.title}}</h1>
+    <p class="lede">{{header.lede}}</p>
+    <div class="anchors">
+      {{#each header.anchors}}
+      <a href="{{this.link}}">{{this.label}}</a>{{/each}}
+    </div>
+  </header>
+
+  <!-- ═══ WHY SPS ═══ -->
+  {{#if why.visible}}<section class="why-section" id="why">
+    <div class="sec-head-row">
+      <div>
+        <div class="sec-eyebrow">{{why.eyebrow}}</div>
+        <h2 class="sec-title">{{why.title}}</h2>
+        <p class="sec-intro">{{why.intro}}</p>
+      </div>
+    </div>
+
+    <div class="pwelcome">
+      <div class="av">{{why.av}}</div>
+      <div>
+        <div class="lbl">{{why.label}}</div>
+        <blockquote>{{why.quote}}</blockquote>
+        <div class="nm">{{{why.name}}}</div>
+      </div>
+    </div>
+
+    <div class="why-pillars">
+      {{#each why.whyPillars}}
+      <div class="why-p">
+        <img class="card-photo" src="{{this.cardPhoto}}" width="900" height="506" alt="{{this.cardPhotoAlt}}" loading="lazy" />
+        <div class="num">{{this.num}}</div>
+        <h4>{{this.heading}}</h4>
+        <p>{{this.text}}</p>
+      </div>{{/each}}
+    </div>
+
+    <p class="soft-cta">{{{why.softCta}}}</p>
+  </section>{{/if}}
+
+  <!-- ═══ PROCESS ═══ -->
+  {{#if process.visible}}<section class="process-section" id="process">
+    <div class="sec-head-row">
+      <div>
+        <div class="sec-eyebrow">{{process.eyebrow}}</div>
+        <h2 class="sec-title">{{process.title}}</h2>
+        <p class="sec-intro">{{process.intro}}</p>
+      </div>
+    </div>
+    <div class="after-grid process-grid">
+      {{#each process.items}}
+      <div class="after-card">
+        <div class="step">{{this.step}}</div>
+        <h4>{{this.heading}}</h4>
+        <p>{{{this.text}}}</p>
+      </div>{{/each}}
+    </div>
+  </section>{{/if}}
+
+  <!-- ═══ AGE ELIGIBILITY ═══ -->
+  {{#if age.visible}}<section class="age-section" id="age">
+    <div class="sec-head-row">
+      <div>
+        <div class="sec-eyebrow">{{age.eyebrow}}</div>
+        <h2 class="sec-title">{{age.title}}</h2>
+        <p class="sec-intro">{{age.intro}}</p>
+      </div>
+    </div>
+
+    <div class="age-table-wrap">
+      <table class="age-table">
+        <thead>
+          <tr>
+            {{#each age.items}}
+            <th>{{this}}</th>{{/each}}
+          </tr>
+        </thead>
+        <tbody>
+          {{#each age.ageTableItems}}
+          <tr>
+            <td class="cls">{{this.className}}</td>
+            <td class="age">{{this.age}}</td>
+            <td>{{this.cell}}</td>
+            <td class="camp">{{this.camp}}</td>
+            <td>{{this.cell2}}</td>
+          </tr>{{/each}}
+        </tbody>
+      </table>
+    </div>
+
+    <div class="age-notes">
+      {{#each age.ageNotes}}
+      <div class="age-note">
+        <div class="k">{{this.label}}</div>
+        <p>{{{this.text}}}</p>
+      </div>{{/each}}
+    </div>
+  </section>{{/if}}
+
+  <!-- ═══ ASSESSMENT ═══ -->
+  {{#if assessment.visible}}<section class="assess-section" id="assessment">
+    <div class="sec-head-row">
+      <div>
+        <div class="sec-eyebrow">{{assessment.eyebrow}}</div>
+        <h2 class="sec-title">{{assessment.title}}</h2>
+        <p class="sec-intro">{{assessment.intro}}</p>
+      </div>
+    </div>
+
+    <div class="assess-list">
+      {{#each assessment.items}}
+
+      <div class="assess-row">
+        <div class="stage">{{this.stage}}<br/><span class="lvl">{{this.level}}</span></div>
+        <div>
+          <p>{{{this.text}}}</p>
+        </div>
+        <div class="meta">
+          <div class="k">{{this.label}}</div>
+          <div class="v">{{{this.value}}}</div>
+        </div>
+      </div>{{/each}}
+    </div>
+
+    <div class="assess-reassure">{{{assessment.assessReassure}}}</div>
+  </section>{{/if}}
+
+  <!-- ═══ VISIT ═══ -->
+  {{#if visit.visible}}<section class="visit-section" id="visit">
+    <div class="sec-head-row">
+      <div>
+        <div class="sec-eyebrow">{{visit.eyebrow}}</div>
+        <h2 class="sec-title">{{visit.title}}</h2>
+        <p class="sec-intro">{{visit.intro}}</p>
+      </div>
+    </div>
+
+    <div class="photo-strip">
+      {{#each visit.items}}
+      <figure><img src="{{this.image}}" width="800" height="600" alt="{{this.imageAlt}}" loading="lazy" /><figcaption aria-hidden="true">{{this.caption}}</figcaption></figure>{{/each}}
+    </div>
+
+    <div class="visit-grid">
+      <div>
+        <div class="visit-tour">
+          <h3>{{visit.heading}}</h3>
+          <div class="sub">{{visit.subtitle}}</div>
+          <ul class="tour-list">
+            {{#each visit.tourListItems}}
+            <li>{{this}}</li>{{/each}}
+          </ul>
+        </div>
+
+        <div class="coordinator">
+          <div class="av">{{visit.av}}</div>
+          <div>
+            <div class="nm">{{visit.name}}</div>
+            <div class="ti">{{visit.tourItem}}</div>
+          </div>
+          <a href="{{visit.link}}">{{visit.label}}</a>
+        </div>
+      </div>
+
+      <div class="visit-side">
+        <div class="visit-card">
+          <h4>{{visit.visitCardHeading}}</h4>
+          <p>{{{visit.text}}}</p>
+          <div class="row">
+            <a class="amber" href="{{visit.amberLink}}"><span class="ico" aria-hidden="true">{{visit.icon}}</span> {{visit.amberLabel}}</a>
+            <a class="outl" href="{{visit.outlLink}}">{{visit.outlLabel}}</a>
+          </div>
+        </div>
+
+        <div class="ask-box">
+          <div class="lbl">{{visit.askBoxLabel}}</div>
+          <h4>{{visit.askBoxHeading}}</h4>
+          <ol>
+            {{#each visit.askBoxItems}}
+            <li>{{this}}</li>{{/each}}
+          </ol>
+        </div>
+
+      </div>
+    </div>
+  </section>{{/if}}
+
+  <!-- ═══ FEES ═══ -->
+  {{#if fees.visible}}<section class="fees-section" id="fees">
+    <div class="sec-head-row">
+      <div>
+        <div class="sec-eyebrow">{{fees.eyebrow}}</div>
+        <h2 class="sec-title">{{fees.title}}</h2>
+        <p class="sec-intro">{{fees.intro}}</p>
+      </div>
+    </div>
+
+    <div class="fees-intro-card">
+      <p>{{{fees.text}}}</p>
+    </div>
+
+    <div class="fees-grid">
+      {{#each fees.items}}
+      <div class="fee-card">
+        <div class="ic">{{this.icon}}</div>
+        <h4>{{this.heading}}</h4>
+        <p>{{this.text}}</p>
+        <ul>
+          {{#each this.items}}
+          <li>{{this}}</li>{{/each}}
+        </ul>
+      </div>{{/each}}
+      {{#each fees.feeCards}}
+      <div class="fee-card">
+        <div class="ic">{{this.icon}}</div>
+        <h4>{{this.heading}}</h4>
+        <p>{{this.text}}</p>
+      </div>{{/each}}
+    </div>
+
+    <div class="fees-close">
+      <p>{{fees.feesCloseText}}</p>
+      <div class="row">
+        <a class="amber" href="{{fees.amberLink}}">{{fees.amberLabel}}</a>
+        <a class="outl" href="{{fees.outlLink}}">{{fees.outlLabel}}</a>
+      </div>
+    </div>
+  </section>{{/if}}
+
+  <!-- ═══ AFTER ADMISSION ═══ -->
+  {{#if after.visible}}<section class="after-section" id="after">
+    <div class="sec-head-row">
+      <div>
+        <div class="sec-eyebrow">{{after.eyebrow}}</div>
+        <h2 class="sec-title">{{after.title}}</h2>
+        <p class="sec-intro">{{after.intro}}</p>
+      </div>
+    </div>
+
+    <div class="after-grid">
+      {{#each after.items}}
+      <div class="after-card">
+        <div class="step">{{this.step}}</div>
+        <h4>{{this.heading}}</h4>
+        <p>{{this.text}}</p>
+      </div>{{/each}}
+    </div>
+
+    <div class="checklist">
+      <div>
+        <div class="lbl">{{after.label}}</div>
+        <h3>{{after.heading}}</h3>
+        <p>{{after.text}}</p>
+      </div>
+      <ul>
+        {{#each after.checklistItems}}
+        <li>{{{this}}}</li>{{/each}}
+      </ul>
+    </div>
+
+    <p class="closing-line">{{after.closingLine}}</p>
+  </section>{{/if}}
+
+  <!-- ═══ FAQ ═══ -->
+  {{#if faq.visible}}<section class="faq-section" id="faq">
+    <div class="sec-head-row">
+      <div>
+        <div class="sec-eyebrow">{{faq.eyebrow}}</div>
+        <h2 class="sec-title">{{faq.title}}</h2>
+        <p class="sec-intro">{{{faq.intro}}}</p>
+      </div>
+    </div>
+
+    <div class="faq-list">
+      {{#each faq.items}}
+      <details class="faq-item">
+        <summary>{{this.question}}</summary>
+        <p>{{{this.answer}}}</p>
+      </details>{{/each}}
+    </div>
+  </section>{{/if}}
+
+  <!-- ═══ CTA STRIP ═══ -->
+  <div class="cta-strip" id="enquire">
+    <h3>{{{enquire.heading}}}</h3>
+    <a href="{{enquire.link}}">{{enquire.label}}</a>
+  </div>
+
+  <!-- ═══ STICKY ADMISSIONS WIDGET ═══ -->
+  <aside class="stick-widget" id="stickWidget">
+    <div class="top">
+      <span class="badge">{{stickWidget.badge}}</span>
+      <button class="x" onclick="document.getElementById('stickWidget').classList.add('hide')" aria-label="{{stickWidget.closeAriaLabel}}">{{stickWidget.close}}</button>
+    </div>
+    <h5>{{stickWidget.heading}}</h5>
+    <p>{{stickWidget.text}}</p>
+    <div class="row">
+      <a class="amber" href="{{stickWidget.amberLink}}">{{stickWidget.amberLabel}}</a>
+      <a class="wa" href="{{stickWidget.waLink}}">{{stickWidget.waLabel}}</a>
+    </div>
+  </aside>
+
+  <!-- ═══ SEO + WHATSAPP NOTES (for school staff, not visible) ═══ -->
+  <script type="application/json" id="sps-staff-notes">
+  {
+    "seoPageTitle": "CBSE Admissions Almora 2025–26 · Sharda Public School",
+    "seoPageTitleChars": 56,
+    "seoMetaDescription": "Admissions open at Sharda Public School Almora — CBSE, Nursery to Class XII. Visit campus, see fees, age criteria, FAQ. Call +91 73005 02640.",
+    "seoMetaDescriptionChars": 154,
+    "whatsappAutoReply": "Namaste! Thank you for writing to Sharda Public School, Almora. \\n\\nAdmissions for Session 2025–26 (Nursery to Class XI) are currently open. Our admissions office is at the Senior Branch, near Circuit House, Dugalkhola — Mon–Sat, 8:30 AM – 2:30 PM.\\n\\nMay we know:\\n1) Your child's name and the class you are enquiring for?\\n2) Your preferred day for a campus visit?\\n\\nA member of our admissions team will reply within working hours. For anything urgent, please call us on +91 73005 02640.\\n\\nWarmly,\\nAdmissions · Sharda Public School"
+  }
+  </script>

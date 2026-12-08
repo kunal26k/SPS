@@ -1,0 +1,544 @@
+<!-- ═══ NAV ═══ -->
+  
+
+  <!-- ═══ HEADER ═══ -->
+  <header class="page-head">
+    <img class="head-photo" src="{{header.headPhoto}}" alt="{{header.headPhotoAlt}}" fetchpriority="high" />
+    <div class="crumb">{{header.crumb}}</div>
+    <span class="head-tag">{{header.headTag}}</span>
+    <h1>{{header.title}}</h1>
+    <p class="lede">{{header.lede}}</p>
+    <div class="anchors">
+      {{#each header.anchors}}
+      <a href="{{this.link}}">{{this.label}}</a>{{/each}}
+    </div>
+  </header>
+
+  <!-- ═══ PROGRAMS OVERVIEW ═══ -->
+  {{#if programs.visible}}<section class="programs-section" id="programs">
+    <div class="sec-head-row">
+      <div>
+        <div class="sec-eyebrow">{{programs.eyebrow}}</div>
+        <h2 class="sec-title">{{programs.title}}</h2>
+        <p class="sec-intro">{{programs.intro}}</p>
+      </div>
+    </div>
+    <div class="pg-grid">
+      {{#each programs.items}}
+      <div class="pg-card">
+        <img class="card-photo" src="{{this.cardPhoto}}" width="900" height="506" alt="{{this.cardPhotoAlt}}" loading="lazy" />
+        <div class="pg-num">{{this.pgNum}}</div>
+        <h3>{{this.heading}}</h3>
+        <div class="grades">{{this.grades}}</div>
+        <p>{{this.text}}</p>
+        <ul class="pg-checks">
+          {{#each this.pgChecks}}
+          <li>{{this}}</li>{{/each}}
+        </ul>
+      </div>{{/each}}
+    </div>
+  </section>{{/if}}
+
+  <!-- ═══ TEACHING PHILOSOPHY ═══ -->
+  {{#if philosophy.visible}}<section class="philo-section" id="philosophy">
+    <div class="sec-head-row">
+      <div>
+        <div class="sec-eyebrow">{{philosophy.eyebrow}}</div>
+        <h2 class="sec-title">{{philosophy.title}}</h2>
+        <p class="sec-intro">{{philosophy.intro}}</p>
+      </div>
+    </div>
+
+    <div class="philo-frame">
+      <div>
+        <div class="lbl">{{philosophy.label}}</div>
+        <h3>{{philosophy.heading}}</h3>
+        <p>{{{philosophy.text}}}</p>
+      </div>
+      <div class="philo-diagram">
+        <div class="core">{{philosophy.core}}</div>
+        <div class="ring">
+          {{#each philosophy.ring}}
+          <div>{{this}}</div>{{/each}}
+        </div>
+      </div>
+    </div>
+
+    <div class="pillars">
+      {{#each philosophy.pillars}}
+      <div class="pillar-cell">
+        <div class="num">{{this.num}}</div>
+        <h4>{{this.heading}}</h4>
+        <p>{{{this.text}}}</p>
+      </div>{{/each}}
+    </div>
+
+    <div class="pull-quote">
+      <div class="mark">{{philosophy.mark}}</div>
+      <div>
+        <blockquote>{{philosophy.quote}}</blockquote>
+        <div class="attrib">{{philosophy.attrib}}</div>
+      </div>
+    </div>
+
+    <div class="ncf-row">
+      <div>
+        <h4>{{philosophy.ncfRowHeading}}</h4>
+        <div class="tag">{{philosophy.tag}}</div>
+      </div>
+      <p>{{philosophy.ncfRowText}}</p>
+    </div>
+  </section>{{/if}}
+
+  <!-- ═══ SUBJECTS & CURRICULUM ═══ -->
+  {{#if subjects.visible}}<section class="subj-section" id="subjects">
+    <div class="sec-head-row">
+      <div>
+        <div class="sec-eyebrow">{{subjects.eyebrow}}</div>
+        <h2 class="sec-title">{{subjects.title}}</h2>
+        <p class="sec-intro">{{subjects.intro}}</p>
+      </div>
+    </div>
+
+    <div class="subj-grid">
+      <!-- PRIMARY -->
+      <div class="subj-card">
+        <div class="level">{{subjects.subjCard1Level}}</div>
+        <h3>{{subjects.subjCard1Heading}}</h3>
+        <div class="meta">{{subjects.subjCard1Meta}}</div>
+        <p>{{subjects.subjCard1Text}}</p>
+        <div class="subj-block">
+          <div class="k">{{subjects.subjCard1Block1Label}}</div>
+          <div class="subj-tags">
+            {{#each subjects.subjCard1Block1Tags}}<span>{{this}}</span>{{/each}}
+          </div>
+        </div>
+        <div class="subj-block">
+          <div class="k">{{subjects.subjCard1Block2Label}}</div>
+          <div class="subj-tags">
+            {{#each subjects.subjCard1Block2Tags}}<span class="amber">{{this}}</span>{{/each}}{{#each subjects.subjCard1Block2Tags2}}<span class="forest">{{this}}</span>{{/each}}
+          </div>
+        </div>
+      </div>
+
+      <!-- MIDDLE -->
+      <div class="subj-card">
+        <div class="level">{{subjects.subjCard2Level}}</div>
+        <h3>{{subjects.subjCard2Heading}}</h3>
+        <div class="meta">{{subjects.subjCard2Meta}}</div>
+        <p>{{subjects.subjCard2Text}}</p>
+        <div class="subj-block">
+          <div class="k">{{subjects.subjCard2Block1Label}}</div>
+          <div class="subj-tags">
+            {{#each subjects.subjCard2Block1Tags}}<span>{{this}}</span>{{/each}}
+          </div>
+        </div>
+        <div class="subj-block">
+          <div class="k">{{subjects.subjCard2Block2Label}}</div>
+          <div class="subj-tags">
+            {{#each subjects.subjCard2Block2Tags}}<span class="forest">{{this}}</span>{{/each}}
+          </div>
+        </div>
+        <div class="subj-block">
+          <div class="k">{{subjects.subjCard2Block3Label}}</div>
+          <div class="subj-tags">
+            {{#each subjects.subjCard2Block3Tags}}<span class="amber">{{this}}</span>{{/each}}{{#each subjects.subjCard2Block3Tags2}}<span>{{this}}</span>{{/each}}
+          </div>
+        </div>
+      </div>
+
+      <!-- SECONDARY -->
+      <div class="subj-card">
+        <div class="level">{{subjects.subjCard3Level}}</div>
+        <h3>{{subjects.subjCard3Heading}}</h3>
+        <div class="meta">{{subjects.subjCard3Meta}}</div>
+        <p>{{{subjects.subjCard3Text}}}</p>
+        <div class="subj-block">
+          <div class="k">{{subjects.subjCard3Block1Label}}</div>
+          <div class="subj-tags">
+            {{#each subjects.subjCard3Block1Tags}}<span>{{this}}</span>{{/each}}
+          </div>
+        </div>
+        <div class="subj-block">
+          <div class="k">{{subjects.subjCard3Block2Label}}</div>
+          <div class="subj-tags">
+            {{#each subjects.subjCard3Block2Tags}}<span class="forest">{{this}}</span>{{/each}}
+          </div>
+        </div>
+        <div class="subj-block">
+          <div class="k">{{subjects.subjCard3Block3Label}}</div>
+          <div class="subj-tags">
+            {{#each subjects.subjCard3Block3Tags}}<span>{{this}}</span>{{/each}}
+          </div>
+        </div>
+      </div>
+
+      <!-- SENIOR -->
+      <div class="subj-card">
+        <div class="level">{{subjects.subjCard4Level}}</div>
+        <h3>{{subjects.subjCard4Heading}}</h3>
+        <div class="meta">{{subjects.subjCard4Meta}}</div>
+        <p>{{subjects.subjCard4Text}}</p>
+        <div class="subj-block">
+          <div class="k">{{subjects.subjCard4Label}}</div>
+          <div class="subj-tags">
+            <span>{{subjects.subjCard4Text2}}</span><span class="forest">{{subjects.subjCard4Forest}}</span><span class="amber">{{subjects.subjCard4Amber}}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="streams">
+      <div class="stream">
+        <span class="ribbon sci">{{subjects.stream1Ribbon}}</span>
+        <h4>{{subjects.stream1Heading}}</h4>
+        <ul>
+          {{#each subjects.stream1Items}}
+          <li>{{{this}}}</li>{{/each}}
+        </ul>
+        <div class="careers">
+          <div class="ck">{{subjects.stream1ChecklistLabel}}</div>
+          {{subjects.stream1Careers}}
+        </div>
+      </div>
+      <div class="stream">
+        <span class="ribbon com">{{subjects.stream2Ribbon}}</span>
+        <h4>{{subjects.stream2Heading}}</h4>
+        <ul>
+          {{#each subjects.stream2Items}}
+          <li>{{{this}}}</li>{{/each}}
+        </ul>
+        <div class="careers">
+          <div class="ck">{{subjects.stream2ChecklistLabel}}</div>
+          {{subjects.stream2Careers}}
+        </div>
+      </div>
+      <div class="stream">
+        <span class="ribbon hum">{{subjects.stream3Ribbon}}</span>
+        <h4>{{subjects.stream3Heading}}</h4>
+        <ul>
+          {{#each subjects.stream3Items}}
+          <li>{{{this}}}</li>{{/each}}
+        </ul>
+        <div class="careers">
+          <div class="ck">{{subjects.stream3ChecklistLabel}}</div>
+          {{subjects.stream3Careers}}
+        </div>
+      </div>
+    </div>
+  </section>{{/if}}
+
+  <!-- ═══ CO-CURRICULAR ═══ -->
+  {{#if arts.visible}}<section class="arts-section" id="arts">
+    <div class="sec-head-row">
+      <div>
+        <div class="sec-eyebrow">{{arts.eyebrow}}</div>
+        <h2 class="sec-title">{{arts.title}}</h2>
+        <p class="sec-intro">{{arts.intro}}</p>
+      </div>
+    </div>
+
+    <div class="photo-strip">
+      {{#each arts.items}}
+      <figure><img src="{{this.image}}" width="800" height="600" alt="{{this.imageAlt}}" loading="lazy" /><figcaption aria-hidden="true">{{this.caption}}</figcaption></figure>{{/each}}
+    </div>
+
+    <div class="arts-grid">
+      <div class="art-card amber">
+        <div class="art-glyph">{{arts.artCard1Glyph}}</div>
+        <h4>{{arts.artCard1Heading}}</h4>
+        <div class="grades">{{arts.artCard1Grades}}</div>
+        <p>{{arts.artCard1Text}}</p>
+      </div>
+      <div class="art-card sky">
+        <div class="art-glyph">{{arts.artCard2Glyph}}</div>
+        <h4>{{arts.artCard2Heading}}</h4>
+        <div class="grades">{{arts.artCard2Grades}}</div>
+        <p>{{arts.artCard2Text}}</p>
+      </div>
+      <div class="art-card">
+        <div class="art-glyph">{{arts.artCard3Glyph}}</div>
+        <h4>{{arts.artCard3Heading}}</h4>
+        <div class="grades">{{arts.artCard3Grades}}</div>
+        <p>{{arts.artCard3Text}}</p>
+      </div>
+      <div class="art-card amber">
+        <div class="art-glyph">{{arts.artCard4Glyph}}</div>
+        <h4>{{arts.artCard4Heading}}</h4>
+        <div class="grades">{{arts.artCard4Grades}}</div>
+        <p>{{arts.artCard4Text}}</p>
+      </div>
+      <div class="art-card navy">
+        <div class="art-glyph">{{arts.artCard5Glyph}}</div>
+        <h4>{{arts.artCard5Heading}}</h4>
+        <div class="grades">{{arts.artCard5Grades}}</div>
+        <p>{{arts.artCard5Text}}</p>
+      </div>
+      <div class="art-card sky">
+        <div class="art-glyph">{{arts.artCard6Glyph}}</div>
+        <h4>{{arts.artCard6Heading}}</h4>
+        <div class="grades">{{arts.artCard6Grades}}</div>
+        <p>{{arts.artCard6Text}}</p>
+      </div>
+      <div class="art-card">
+        <div class="art-glyph">{{arts.artCard7Glyph}}</div>
+        <h4>{{arts.artCard7Heading}}</h4>
+        <div class="grades">{{arts.artCard7Grades}}</div>
+        <p>{{arts.artCard7Text}}</p>
+      </div>
+      <div class="art-card amber">
+        <div class="art-glyph">{{arts.artCard8Glyph}}</div>
+        <h4>{{arts.artCard8Heading}}</h4>
+        <div class="grades">{{arts.artCard8Grades}}</div>
+        <p>{{arts.artCard8Text}}</p>
+      </div>
+    </div>
+  </section>{{/if}}
+
+  <!-- ═══ ACADEMIC SUPPORT ═══ -->
+  {{#if support.visible}}<section class="support-section" id="support">
+    <div class="sec-head-row">
+      <div>
+        <div class="sec-eyebrow">{{support.eyebrow}}</div>
+        <h2 class="sec-title">{{support.title}}</h2>
+        <p class="sec-intro">{{support.intro}}</p>
+      </div>
+    </div>
+
+    <div class="sup-grid">
+      {{#each support.items}}
+      <div class="sup-card">
+        <div class="ic">{{this.icon}}</div>
+        <h4>{{this.heading}}</h4>
+        <p>{{{this.text}}}</p>
+        <span class="who">{{this.who}}</span>
+      </div>{{/each}}
+    </div>
+
+    <div class="integrity">
+      <div>
+        <h4>{{support.heading}}</h4>
+        <div class="tag">{{support.tag}}</div>
+      </div>
+      <p>{{support.text}}</p>
+    </div>
+  </section>{{/if}}
+
+  <!-- ═══ RESULTS / OUTCOMES ═══ -->
+  {{#if results.visible}}<section class="results-section" id="results">
+    <div class="sec-head-row">
+      <div>
+        <div class="sec-eyebrow">{{results.eyebrow}}</div>
+        <h2 class="sec-title">{{results.title}}</h2>
+        <p class="sec-intro">{{results.intro}}</p>
+      </div>
+    </div>
+
+    <div class="stat-strip">
+      {{#each results.items}}
+      <div class="stat-cell"><div class="num">{{this.num}}</div><div class="lbl">{{this.label}}</div></div>{{/each}}
+    </div>
+
+    <div class="results-table-wrap">
+      <h4>{{results.heading}}</h4>
+      <div class="sub">{{results.subtitle}}</div>
+      <table class="results-table">
+        <thead>
+          <tr>
+            {{#each results.resultsTableItems}}
+            <th>{{this}}</th>{{/each}}
+          </tr>
+        </thead>
+        <tbody>
+          {{#each results.items2}}
+          <tr>
+            {{#each this.items}}
+            <td>{{this}}</td>{{/each}}
+            <td class="ok">{{this.ok}}</td>
+            {{#each this.pcts}}
+            <td class="pct">{{this}}</td>{{/each}}
+            <td>{{this.cell}}</td>
+          </tr>{{/each}}
+        </tbody>
+      </table>
+      <div class="results-actions">
+        <a href="{{results.amberLink}}" class="amber">{{results.amberLabel}}</a>
+        <a href="{{results.link}}">{{results.label}}</a>
+      </div>
+    </div>
+
+    <div class="destinations">
+      <h4>{{results.destinationsHeading}}</h4>
+      <div class="sub">{{results.destinationsSubtitle}}</div>
+      <div class="dest-strip">
+        {{#each results.destCells}}
+        <div class="dest-cell"><div class="nm">{{this.name}}</div><div class="loc">{{this.location}}</div></div>{{/each}}
+      </div>
+      <div class="dest-note">{{results.destNote}}</div>
+    </div>
+
+    <div class="geog">{{results.geog}}</div>
+  </section>{{/if}}
+
+  <!-- ═══ SIGNATURE PROGRAMS ═══ -->
+  {{#if signature.visible}}<section class="sig-section" id="signature">
+    <div class="sec-head-row">
+      <div>
+        <div class="sec-eyebrow">{{signature.eyebrow}}</div>
+        <h2 class="sec-title">{{signature.title}}</h2>
+        <p class="sec-intro">{{signature.intro}}</p>
+      </div>
+    </div>
+
+    <div class="sig-list" style="border-top:1px solid var(--border)">
+
+      {{#each signature.items}}
+
+      <div class="sig-row">
+        <div class="num">{{this.num}}</div>
+        <div>
+          <h4>{{this.heading}}</h4>
+          <div class="lvl">{{this.level}}</div>
+          <p>{{this.text}}</p>
+        </div>
+        <div class="sig-takeaway">
+          <div class="k">{{this.label}}</div>
+          <div class="v">{{this.value}}</div>
+        </div>
+      </div>{{/each}}
+
+    </div>
+  </section>{{/if}}
+
+  <!-- ═══ INTERNATIONAL FACULTY ═══ -->
+  {{#if international.visible}}<section class="intl-section" id="international">
+    <div class="sec-head-row">
+      <div>
+        <div class="sec-eyebrow">{{international.eyebrow}}</div>
+        <h2 class="sec-title">{{international.title}}</h2>
+        <p class="sec-intro">{{international.intro}}</p>
+      </div>
+    </div>
+
+    <div class="intl-grid">
+      <div class="intl-text">
+        <div class="badge">{{international.badge}}</div>
+        {{#each international.intlText}}
+        <p>{{{this}}}</p>{{/each}}
+      </div>
+
+      <div class="intl-card">
+        <div class="top">
+          <div class="intl-portrait">{{international.intlPortrait}}</div>
+          <div>
+            <div class="nm">{{international.name}}</div>
+            <div class="ti">{{international.tourItem}}</div>
+          </div>
+        </div>
+        <div class="meta-grid">
+          {{#each international.items}}
+          <div>
+            <div class="k">{{this.label}}</div>
+            <div class="v">{{this.value}}</div>
+          </div>{{/each}}
+        </div>
+        <blockquote>{{international.quote}}</blockquote>
+      </div>
+    </div>
+  </section>{{/if}}
+
+  <!-- ═══ EVENTS ═══ -->
+  {{#if events.visible}}<section class="events-section" id="events">
+    <div class="sec-head-row">
+      <div>
+        <div class="sec-eyebrow">{{events.eyebrow}}</div>
+        <h2 class="sec-title">{{events.title}}</h2>
+        <p class="sec-intro">{{events.intro}}</p>
+      </div>
+    </div>
+
+    <div class="ev-grid">
+      <article class="ev">
+        <div class="ev-date"><span class="d">{{events.event1Day}}</span><span class="my">{{events.event1MonthYear}}</span></div>
+        <span class="pill acad">{{events.event1Pill}}</span>
+        <h4>{{events.event1Heading}}</h4>
+        <div class="where">{{events.event1Where}}</div>
+        <p>{{events.event1Text}}</p>
+        <div class="who">{{events.event1Who}}</div>
+      </article>
+      <article class="ev">
+        <div class="ev-date"><span class="d">{{events.event2Day}}</span><span class="my">{{events.event2MonthYear}}</span></div>
+        <span class="pill cult">{{events.event2Pill}}</span>
+        <h4>{{events.event2Heading}}</h4>
+        <div class="where">{{events.event2Where}}</div>
+        <p>{{events.event2Text}}</p>
+        <div class="who">{{events.event2Who}}</div>
+      </article>
+      {{#each events.items}}
+      <article class="ev">
+        <div class="ev-date"><span class="d">{{this.day}}</span><span class="my">{{this.monthYear}}</span></div>
+        <span class="pill acad">{{this.pill}}</span>
+        <h4>{{this.heading}}</h4>
+        <div class="where">{{this.where}}</div>
+        <p>{{this.text}}</p>
+        <div class="who">{{this.who}}</div>
+      </article>{{/each}}
+      <article class="ev">
+        <div class="ev-date"><span class="d">{{events.event5Day}}</span><span class="my">{{events.event5MonthYear}}</span></div>
+        <span class="pill sport">{{events.event5Pill}}</span>
+        <h4>{{events.event5Heading}}</h4>
+        <div class="where">{{events.event5Where}}</div>
+        <p>{{events.event5Text}}</p>
+        <div class="who">{{events.event5Who}}</div>
+      </article>
+      <article class="ev">
+        <div class="ev-date"><span class="d">{{events.event6Day}}</span><span class="my">{{events.event6MonthYear}}</span></div>
+        <span class="pill acad">{{events.event6Pill}}</span>
+        <h4>{{events.event6Heading}}</h4>
+        <div class="where">{{events.event6Where}}</div>
+        <p>{{events.event6Text}}</p>
+        <div class="who">{{events.event6Who}}</div>
+      </article>
+    </div>
+  </section>{{/if}}
+
+  <!-- ═══ VISIT BOX ═══ -->
+  {{#if visit.visible}}<section class="visit-section" id="visit">
+    <div class="visit-box">
+      <div>
+        <div class="lbl">{{visit.label}}</div>
+        <h3>{{visit.heading}}</h3>
+        <p>{{visit.text}}</p>
+        <a href="{{visit.ctaLink}}" class="cta">{{visit.ctaLabel}}</a>
+      </div>
+      <ol>
+        {{#each visit.items}}
+        <li>{{{this}}}</li>{{/each}}
+      </ol>
+    </div>
+  </section>{{/if}}
+
+  <!-- ═══ FAQ ═══ -->
+  {{#if faq.visible}}<section class="faq-section" id="faq">
+    <div class="sec-head-row">
+      <div>
+        <div class="sec-eyebrow">{{faq.eyebrow}}</div>
+        <h2 class="sec-title">{{faq.title}}</h2>
+        <p class="sec-intro">{{faq.intro}}</p>
+      </div>
+    </div>
+
+    <div class="faq-list">
+      {{#each faq.items}}
+      <details class="faq-item">
+        <summary>{{this.question}}</summary>
+        <p>{{this.answer}}</p>
+      </details>{{/each}}
+    </div>
+  </section>{{/if}}
+
+  <!-- ═══ CTA STRIP ═══ -->
+  <div class="cta-strip">
+    <h3>{{{ctaStrip.heading}}}</h3>
+    <a href="{{ctaStrip.link}}">{{ctaStrip.label}}</a>
+  </div>

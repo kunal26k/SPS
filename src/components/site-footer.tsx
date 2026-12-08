@@ -1,13 +1,8 @@
+import site from "@content/site.json";
 import { school } from "@/site/school";
 import { siteLinks } from "@/site/links";
 
-const admissions = [
-  { href: "/admissions#why", label: "Why SPS" },
-  { href: "/admissions#age", label: "Age criteria" },
-  { href: "/admissions#visit", label: "Campus visit" },
-  { href: "/admissions#fees", label: "Fees" },
-  { href: "/admissions#faq", label: "Admissions FAQ" },
-];
+const { footer } = site;
 
 export function SiteFooter() {
   return (
@@ -15,17 +10,14 @@ export function SiteFooter() {
       <div className="footer-top">
         <div className="footer-brand">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/uploads/SPS-crest.png" alt="Sharda Public School" />
-          <p>
-            Sharda Public School stands in the ancient Deodar forests of Almora, Uttarakhand — a school of
-            excellence, character, and Himalayan spirit.
-          </p>
+          <img src={footer.crestImage} alt={footer.crestAlt} />
+          <p>{footer.about}</p>
           <p className="footer-affil">
             CBSE Affiliated · Aff. No. {school.affiliationNumber} · Almora, Uttarakhand · Est. {school.established}
           </p>
         </div>
         <div className="footer-col">
-          <h5>Explore</h5>
+          <h5>{footer.exploreHeading}</h5>
           <ul>
             {siteLinks.map((l) => (
               <li key={l.href}>
@@ -35,9 +27,9 @@ export function SiteFooter() {
           </ul>
         </div>
         <div className="footer-col">
-          <h5>Admissions</h5>
+          <h5>{footer.admissionsHeading}</h5>
           <ul>
-            {admissions.map((l) => (
+            {footer.admissionsLinks.map((l) => (
               <li key={l.label}>
                 <a href={l.href}>{l.label}</a>
               </li>
@@ -45,7 +37,7 @@ export function SiteFooter() {
           </ul>
         </div>
         <div className="footer-col">
-          <h5>Contact</h5>
+          <h5>{footer.contactHeading}</h5>
           <ul>
             <li>
               <a href={school.phones.admissions.tel}>{school.phones.admissions.label}</a>
@@ -60,13 +52,13 @@ export function SiteFooter() {
               <a href={`mailto:${school.email.admissions}`}>{school.email.admissions}</a>
             </li>
             <li>
-              <a href={school.whatsapp}>WhatsApp us</a>
+              <a href={school.whatsapp}>{footer.whatsappLabel}</a>
             </li>
           </ul>
         </div>
       </div>
       <div className="footer-bottom">
-        <p>© 2026 Sharda Public School, Almora, Uttarakhand. All rights reserved.</p>
+        <p>{footer.copyright}</p>
         <div className="footer-motto">
           {school.motto} · {school.mottoMeaning}
         </div>
