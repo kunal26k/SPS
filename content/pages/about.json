@@ -1,6 +1,7 @@
 {
   "header": {
     "headPhoto": "/photos/banner-about.jpg",
+    "headPhotoAlt": "",
     "crumb": "Home / About",
     "title": "A school of excellence in the Deodar forests of Almora.",
     "lede": "All you need to know about Sharda Public School — how to reach us, who leads us, how admissions work, and what our families and alumni have to say."
@@ -158,6 +159,7 @@
         "stars": "★ ★ ★ ★ ★",
         "quote": "What sets Sharda apart isn't the mountains — it's how the teachers know every child. Our daughter went from anxious about Maths to leading her class quiz team in two years.",
         "initials": "RK",
+        "tone": "",
         "name": "Reema & Karan Bisht",
         "role": "Parents · Class VII & Class III"
       },
@@ -181,6 +183,7 @@
         "stars": "★ ★ ★ ★ ☆",
         "quote": "Teaching here for nine years has been the steadiest, most dignified work of my career. The school protects classroom time fiercely, and that lets us actually teach.",
         "initials": "PJ",
+        "tone": "",
         "name": "Prof. Padmini Joshi",
         "role": "Faculty · Department of Literature"
       },
