@@ -57,29 +57,12 @@ jobs:
           npm install --prefix "$RUNNER_TEMP/sharp" sharp@0.35.5
           echo "SHARP_DIR=$RUNNER_TEMP/sharp" >> "$GITHUB_ENV"
 
-      # Normally a no-op (photos are processed on every save); a commit here lands on main only,
-      # so push it to preview too to keep the branches equal.
-      - name: Process uploaded photos
+      # Processes uploaded photos and restores keys Pages CMS deleted (it drops empty strings on save).
+      # Normally a no-op; a commit here lands on main, so it is pushed to preview too to keep the
+      # branches equal. Then checks the CMS config is up to date.
+      - name: Prepare content
         if: steps.apply.outputs.applied == 'true'
-        run: |
-          node scripts/process-photos.mjs
-          if [ -n "$(git status --porcelain)" ]; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add -A
-            git commit -m "chore(photos): process uploads"
-            git push origin HEAD:main
-            git push origin HEAD:preview
-          else
-            echo "No photo changes."
-          fi
-
-      - name: Check the CMS config is up to date
-        if: steps.apply.outputs.applied == 'true'
-        run: |
-          node scripts/gen-pages-yml.mjs
-          git diff --exit-code .pages.yml
-          node scripts/check-pages-yml.mjs
+        run: scripts/prepare-content.sh main preview
 
       # main and preview are the same commit now, so the two builds are identical apart from the
       # noindex tag and the compare page.

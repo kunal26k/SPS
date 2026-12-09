@@ -337,6 +337,9 @@ function inferField(key, values, path, ctx) {
   const ordered = { name, label, type };
   if (rest.description !== undefined) ordered.description = rest.description;
   if (rest.readonly) ordered.readonly = true;
+  // A "Show this section" toggle defaults to on: Pages CMS drops empty values on save, and
+  // scripts/fill-empty-fields.mjs restores a missing `visible` from this default.
+  if (key === "visible" && type === "boolean") ordered.default = true;
   if (HIDDEN_PATHS.has(id)) ordered.hidden = true;
   for (const k of ["list", "options", "fields"]) if (rest[k] !== undefined) ordered[k] = rest[k];
   return ordered;
