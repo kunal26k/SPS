@@ -4,7 +4,7 @@
     "headPhotoAlt": "",
     "crumb": "Home / About",
     "title": "A school of excellence in the Deodar forests of Almora.",
-    "lede": "Everything you need to know about Sharda Public School — how to reach us, who leads us, how admissions work, and what our families and alumni have to say."
+    "lede": "All you need to know about Sharda Public School — how to reach us, who leads us, how admissions work, and what our families and alumni have to say."
   },
   "contact": {
     "visible": true,
@@ -32,8 +32,14 @@
     "mapText": "Two campuses in Almora: the Junior Branch at Khatyari for Nursery to Class V, and the Senior Branch near Circuit House, Dugalkhola, for Classes VI to XII. Admissions visits are at the Senior Branch.",
     "mapCaption": "Khatyari · Dugalkhola · Almora",
     "mapFacts": [
-      { "label": "Junior Branch", "value": "Khatyari · Nursery–V" },
-      { "label": "Senior Branch", "value": "Dugalkhola · VI–XII" }
+      {
+        "label": "Junior Branch",
+        "value": "Khatyari · Nursery–V"
+      },
+      {
+        "label": "Senior Branch",
+        "value": "Dugalkhola · VI–XII"
+      }
     ],
     "mapPhoto": "/photos/about-hills.jpg",
     "mapPhotoAlt": "The school campus with the Kumaon hills behind"
@@ -62,18 +68,50 @@
     "asideTitle": "At a glance",
     "asideText": "The admissions office is at the Senior Branch, near Circuit House, Dugalkhola. Walk-ins are welcome; a call or WhatsApp lets us arrange a teacher and a class to visit.",
     "keyFacts": [
-      { "label": "Session", "value": "2025–26" },
-      { "label": "Classes open", "value": "Nursery – XI" },
-      { "label": "Office hours", "value": "Mon–Sat · 8:30–2:30" },
-      { "label": "Where", "value": "Senior Branch" }
+      {
+        "label": "Session",
+        "value": "2025–26"
+      },
+      {
+        "label": "Classes open",
+        "value": "Nursery – XI"
+      },
+      {
+        "label": "Office hours",
+        "value": "Mon–Sat · 8:30–2:30"
+      },
+      {
+        "label": "Where",
+        "value": "Senior Branch"
+      }
     ],
     "buttonLabel": "Read the admissions guide",
     "buttonLink": "/admissions",
     "steps": [
-      { "number": "01", "meta": "Step One", "title": "Enquiry & school visit.", "text": "Visit our campus or connect with us to understand our programs and environment." },
-      { "number": "02", "meta": "Step Two", "title": "Registration.", "text": "Collect the admission form and submit it with the required documents." },
-      { "number": "03", "meta": "Step Three", "title": "Interaction / assessment.", "text": "A brief, age-appropriate interaction or assessment to understand class readiness." },
-      { "number": "04", "meta": "Step Four", "title": "Verification & confirmation.", "text": "Admission is finalised after document verification and fee submission." }
+      {
+        "number": "01",
+        "meta": "Step One",
+        "title": "Enquiry & school visit.",
+        "text": "Visit our campus or connect with us to understand our programs and environment."
+      },
+      {
+        "number": "02",
+        "meta": "Step Two",
+        "title": "Registration.",
+        "text": "Collect the admission form and submit it with the required documents."
+      },
+      {
+        "number": "03",
+        "meta": "Step Three",
+        "title": "Interaction / assessment.",
+        "text": "A brief, age-appropriate interaction or assessment to understand class readiness."
+      },
+      {
+        "number": "04",
+        "meta": "Step Four",
+        "title": "Verification & confirmation.",
+        "text": "Admission is finalised after document verification and fee submission."
+      }
     ]
   },
   "help": {
@@ -82,10 +120,26 @@
     "title": "Who to call for what.",
     "subtitle": "Call the admissions line for anything about joining SPS, or the school office for everything else. Admissions office hours:",
     "lines": [
-      { "icon": "A", "name": "Admissions", "note": "Enquiries, visits, forms · also on WhatsApp" },
-      { "icon": "O", "name": "School Office", "note": "General enquiries" },
-      { "icon": "O", "name": "School Office", "note": "Alternate line" },
-      { "icon": "O", "name": "School Office", "note": "Alternate line" }
+      {
+        "icon": "A",
+        "name": "Admissions",
+        "note": "Enquiries, visits, forms · also on WhatsApp"
+      },
+      {
+        "icon": "O",
+        "name": "School Office",
+        "note": "General enquiries"
+      },
+      {
+        "icon": "O",
+        "name": "School Office",
+        "note": "Alternate line"
+      },
+      {
+        "icon": "O",
+        "name": "School Office",
+        "note": "Alternate line"
+      }
     ],
     "extraTitle": "Can't find what you need?",
     "extraBefore": "Write to",
