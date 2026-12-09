@@ -3,7 +3,7 @@
 #   main    -> https://kunal26k.github.io/SPS/            (root of the gh-pages branch)
 #   preview -> https://kunal26k.github.io/SPS/preview/    (gh-pages/preview/)
 #
-# Steps: process uploaded photos, build, deploy. Admins edit on `preview` in Pages CMS; applying
+# Steps: process uploaded photos, build, deploy (main also re-syncs and redeploys preview). Admins edit on `preview` in Pages CMS; applying
 # their changes is merging preview into main.
 #
 # Versions: package.json has no packageManager/engines, so Node 20 is used, and pnpm 9 because
@@ -75,14 +75,19 @@ jobs:
           git diff --exit-code .pages.yml
           node scripts/check-pages-yml.mjs
 
-      - name: Build the static site
-        run: pnpm export:site
+      # Builds, stamps with the commit sha, and publishes (main -> live + compare page, preview -> /preview/).
+      - name: Build and deploy
+        run: scripts/build-and-deploy.sh "$BRANCH"
 
-      - name: Keep the preview out of search engines
-        if: env.BRANCH == 'preview'
+      # Pushes made with GITHUB_TOKEN do not start other workflow runs, so this job syncs preview AND
+      # rebuilds it itself. Only after a successful main deploy.
+      - name: Sync preview with main
+        id: sync
+        if: env.BRANCH == 'main'
+        run: scripts/sync-preview.sh "$(git rev-parse HEAD)"
+
+      - name: Rebuild preview
+        if: env.BRANCH == 'main' && steps.sync.outputs.changed == 'true'
         run: |
-          find site-dist -name '*.html' -exec sed -i 's|<head>|<head><meta name="robots" content="noindex">|' {} +
-          test "$(grep -L 'name="robots" content="noindex"' site-dist/*.html | wc -l)" = "0"
-
-      - name: Deploy to gh-pages
-        run: scripts/deploy-gh-pages.sh "$BRANCH" site-dist
+          pnpm install --frozen-lockfile
+          scripts/build-and-deploy.sh preview
