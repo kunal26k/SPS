@@ -27,7 +27,7 @@ export default function AboutPage() {
         {/* ═══ PAGE HEAD ═══ */}
         <header className="page-head">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img className="head-photo" src={header.headPhoto} alt={header.headPhotoAlt} fetchPriority="high" />
+          <img className="head-photo" src={header.headPhoto} alt={header.headPhotoAlt ?? ""} fetchPriority="high" />
           <div className="crumb">{header.crumb}</div>
           <h1>{header.title}</h1>
           <p className="lede">{header.lede}</p>

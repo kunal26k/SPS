@@ -9,8 +9,9 @@
 //   {{#if path}}...{{/if}}  render the block only when the value is truthy
 //
 // A path starts at the top of the page's JSON ("programs.title"), or with "this." inside a loop.
-// A path that does not exist THROWS (naming the path), so a typo in the JSON or the template
-// fails the build instead of silently rendering a blank.
+// A missing value renders as blank (an {{#each}} over a missing list repeats nothing), because
+// Pages CMS removes a field from the JSON when an admin leaves it empty. Typos in field names are
+// caught by scripts/check-pages-yml.mjs instead. A value of the wrong type still throws.
 
 type Node =
   | { kind: "text"; text: string }
@@ -59,9 +60,7 @@ function lookup(path: string, root: unknown, scope: unknown): unknown {
     parts.shift();
   }
   for (const part of parts) {
-    if (value === null || typeof value !== "object" || !(part in value)) {
-      throw new Error(`Content error: "${path}" is missing (no "${part}" in the data)`);
-    }
+    if (value === null || typeof value !== "object" || !(part in value)) return undefined;
     value = (value as Record<string, unknown>)[part];
   }
   return value;
@@ -75,7 +74,7 @@ function render(nodes: Node[], root: unknown, scope: unknown): string {
     if (n.kind === "text") {
       out += n.text;
     } else if (n.kind === "var") {
-      const v = lookup(n.path, root, scope);
+      const v = lookup(n.path, root, scope) ?? "";
       if (typeof v !== "string" && typeof v !== "number") {
         throw new Error(`Content error: "${n.path}" must be text or a number, found ${v === null ? "null" : typeof v}`);
       }
@@ -83,7 +82,7 @@ function render(nodes: Node[], root: unknown, scope: unknown): string {
     } else if (n.kind === "if") {
       if (lookup(n.path, root, scope)) out += render(n.body, root, scope);
     } else {
-      const list = lookup(n.path, root, scope);
+      const list = lookup(n.path, root, scope) ?? [];
       if (!Array.isArray(list)) throw new Error(`Content error: "${n.path}" must be a list`);
       for (const item of list) out += render(n.body, root, item);
     }
