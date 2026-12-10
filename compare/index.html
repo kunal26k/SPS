@@ -650,7 +650,11 @@
   // ---- Apply -----------------------------------------------------------------------------------------------------------------
   const applyUrl = () => `https://github.com/${REPO}/actions/workflows/apply.yml`;
   const dialog = $('applyDialog');
-  $('applyBtn').addEventListener('click', () => dialog.showModal());
+  // Inside the admin portal (embedded as its Before / after view) the portal's own Publish page
+  // applies directly, so send the click there instead of to GitHub.
+  const portal = (() => { try { return window.top !== window && /\/admin\//.test(window.top.location.pathname) ? window.top : null; } catch (e) { return null; } })();
+  if (portal) $('applyBtn').textContent = 'Go to Publish…';
+  $('applyBtn').addEventListener('click', () => { if (portal) portal.location.hash = '#/publish'; else dialog.showModal(); });
   $('applyCancel').addEventListener('click', () => dialog.close());
   $('applyGo').addEventListener('click', () => { window.open(applyUrl(), '_blank', 'noopener'); dialog.close(); });
 
