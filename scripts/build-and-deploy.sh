@@ -9,6 +9,7 @@
 #      (the compare page reads it to tell whether the deployed site is up to date)
 #   3. preview: add <meta name="robots" content="noindex"> to every html page
 #      main:    copy cms/compare/index.html to site-dist/compare/index.html (noindex)
+#               and the admin portal cms/admin/* (+ scripts/lib/pages-yml.mjs as pages-yml.js) to site-dist/admin/
 #   4. scripts/deploy-gh-pages.sh <branch> site-dist
 #
 # DEPLOY_NO_PUSH / DEPLOY_REMOTE are passed through to deploy-gh-pages.sh.
@@ -43,6 +44,22 @@ else
   grep -q 'name="robots" content="noindex"' cms/compare/index.html || { echo "build-and-deploy: compare page lacks noindex" >&2; exit 1; }
   mkdir -p site-dist/compare
   cp cms/compare/index.html site-dist/compare/index.html
+
+  # The admin portal (cms/admin) is plain files served at <site>/admin/. Its YAML reader is the same
+  # scripts/lib/pages-yml.mjs the scripts use (one source), copied in as pages-yml.js; it must not import Node modules.
+  admin_files="index.html styles.css app.js dom.js form.js github.js model.js picker.js"
+  for f in $admin_files; do
+    [ -f "cms/admin/$f" ] || { echo "build-and-deploy: cms/admin/$f missing" >&2; exit 1; }
+  done
+  grep -q 'name="robots" content="noindex"' cms/admin/index.html || { echo "build-and-deploy: admin page lacks noindex" >&2; exit 1; }
+  if grep -Eq '^[[:space:]]*import[[:space:]]|require\(' scripts/lib/pages-yml.mjs; then
+    echo "build-and-deploy: scripts/lib/pages-yml.mjs must not import anything (it also runs in the browser)" >&2; exit 1
+  fi
+  mkdir -p site-dist/admin
+  for f in $admin_files; do cp "cms/admin/$f" "site-dist/admin/$f"; done
+  cp scripts/lib/pages-yml.mjs site-dist/admin/pages-yml.js
+  SPS_BUILD_SHA="$sha" perl -pi -e 's|<head>|<head><meta name="sps-build" content="$ENV{SPS_BUILD_SHA}">|' site-dist/admin/index.html
+  grep -q "name=\"sps-build\" content=\"$sha\"" site-dist/admin/index.html || { echo "build-and-deploy: admin page was not stamped" >&2; exit 1; }
 fi
 
 scripts/deploy-gh-pages.sh "$branch" site-dist
