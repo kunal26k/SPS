@@ -2,32 +2,62 @@
   "nav": {
     "ariaLabel": "Main",
     "menuLabel": "Menu",
-    "crestImage": "/uploads/SPS-crest.png",
+    "crestImage": "/uploads/sharda-public-school-original-2.png",
     "crestAlt": "Sharda Public School",
     "brandName": "Sharda Public School",
     "brandMotto": "Learn • Excel • Perform",
     "links": [
-      { "label": "Home", "href": "/" },
-      { "label": "Academics", "href": "/academics" },
-      { "label": "Admissions", "href": "/admissions" },
-      { "label": "Events & Gallery", "href": "/events-gallery" },
-      { "label": "About", "href": "/about" }
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "Academics",
+        "href": "/academics"
+      },
+      {
+        "label": "Admissions",
+        "href": "/admissions"
+      },
+      {
+        "label": "Events & Gallery",
+        "href": "/events-gallery"
+      },
+      {
+        "label": "About",
+        "href": "/about"
+      }
     ],
     "applyLabel": "Apply Now",
     "applyLink": "/admissions#enquire"
   },
   "footer": {
-    "crestImage": "/uploads/SPS-crest.png",
+    "crestImage": "/uploads/sharda-public-school-original.png",
     "crestAlt": "Sharda Public School",
     "about": "Sharda Public School stands in the ancient Deodar forests of Almora, Uttarakhand — a school of excellence, character, and Himalayan spirit.",
     "exploreHeading": "Explore",
     "admissionsHeading": "Admissions",
     "admissionsLinks": [
-      { "label": "Why SPS", "href": "/admissions#why" },
-      { "label": "Age criteria", "href": "/admissions#age" },
-      { "label": "Campus visit", "href": "/admissions#visit" },
-      { "label": "Fees", "href": "/admissions#fees" },
-      { "label": "Admissions FAQ", "href": "/admissions#faq" }
+      {
+        "label": "Why SPS",
+        "href": "/admissions#why"
+      },
+      {
+        "label": "Age criteria",
+        "href": "/admissions#age"
+      },
+      {
+        "label": "Campus visit",
+        "href": "/admissions#visit"
+      },
+      {
+        "label": "Fees",
+        "href": "/admissions#fees"
+      },
+      {
+        "label": "Admissions FAQ",
+        "href": "/admissions#faq"
+      }
     ],
     "contactHeading": "Contact",
     "whatsappLabel": "WhatsApp us",
