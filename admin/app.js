@@ -568,9 +568,14 @@ async function viewPublish(main) {
     else if (dispatchedAt && !applyRun) applyStatus.append("Waiting for GitHub to start the run…");
     else if (applyRun) {
       const label = { queued: "Queued", "in progress": "In progress", succeeded: "Succeeded", failed: "Failed", cancelled: "Cancelled" }[st];
-      applyStatus.append(`Apply run: ${label}. `, h("a", { href: applyRun.html_url, target: "_blank", rel: "noopener" }, "View on GitHub"));
-      if (st === "succeeded") applyStatus.append(" The live site updates within a couple of minutes.");
-      if (st === "failed") applyStatus.append(" Nothing was changed on the live site. Open the run on GitHub to see why.");
+      // A run shown when the page opens (not started from here) is history: say when it ran, and don't
+      // suggest that anything is about to change on the live site.
+      const mine = Boolean(dispatchedAt) || active;
+      const prefix = mine ? `Apply run: ${label}. ` : `Last publish: ${label.toLowerCase()} on ${ist(applyRun.created_at)}. `;
+      applyStatus.append(prefix, h("a", { href: applyRun.html_url, target: "_blank", rel: "noopener" }, "View on GitHub"));
+      if (mine && st === "succeeded") applyStatus.append(" The live site updates within a couple of minutes.");
+      if (mine && st === "failed") applyStatus.append(" Nothing was changed on the live site. Open the run on GitHub to see why.");
+      if (!mine && ahead) applyStatus.append(" The saves listed above are not live yet: press Apply to live to publish them.");
     }
   };
 
